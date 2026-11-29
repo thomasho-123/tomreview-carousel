@@ -1,0 +1,33 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (27/11/2026) · Ảnh minh họa: Pexels / Pixabay, không phải Lily Audio Genesis Pure",
+ "image_license": "Pixabay Content License (pixabay.com/service/license-summary); ảnh id 1868612",
+ "slides": [
+  {
+   "label": "TAI NGHE MỚI",
+   "html": "<div class='kicker'>Đang gọi vốn Kickstarter</div><div class='title md'>Tai nghe <span class='accent'>không có nam châm?</span></div><div class='sub'>(Lily Audio Genesis Pure)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:640px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: Pexels / Pixabay, không phải Genesis Pure"
+  },
+  {
+   "label": "CÔNG NGHỆ",
+   "html": "<div class='num'>01</div><div class='title md'>Driver <span class='hl'>áp điện</span> thay nam châm</div><div class='body'>Tai nghe thường dùng <b>nam châm + cuộn dây</b>. Genesis Pure dùng driver áp điện <b>CrystalCore thế hệ 2</b>, đẩy trực tiếp màng loa.</div><div class='pills'><span class='pill'>Không nam châm</span><span class='pill'>Không cuộn dây</span></div><div class='note'><p>Hãng nói: cần 1/3 điện áp</p><p>so với thế hệ trước</p></div>"
+  },
+  {
+   "label": "THÔNG SỐ",
+   "html": "<div class='num'>02</div><div class='title md'>Thông số <span class='hl'>hãng công bố</span></div><div class='pc'><div class='pro'><h4>Thiết kế</h4><p>• Hở lưng (open-back)</p><p>• Nặng dưới 300 g</p><p>• Đệm tai thay được</p><p>• Thép, nhôm, da cừu</p></div><div class='con'><h4>Âm thanh</h4><p>• Màng tổ ong 75 mm</p><p>• 20 Hz – 55 kHz</p><p>• Dùng dây</p><p>• Ráp ở California</p></div></div>"
+  },
+  {
+   "label": "GIÁ",
+   "html": "<div class='num'>03</div><div class='title md'>Gọi vốn từ <span class='hl'>770 USD</span></div><div class='bars'><div class='lab'>Kickstarter, mức 1</div><div class='bar'><div class='f' style='flex:770'>770 USD</div><div style='flex:430'></div></div><div class='lab'>Kickstarter, mức 2</div><div class='bar'><div class='f' style='flex:820'>820 USD</div><div style='flex:380'></div></div><div class='lab'>Giá bán lẻ dự kiến</div><div class='bar'><div class='f' style='flex:1'>1.200 USD</div></div></div><div class='body' style='margin-top:40px'>Hãng dự kiến giao những chiếc đầu tiên vào <b>tháng 4/2027</b>.</div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Trước khi <span class='hl'>xuống tiền</span></div><div class='pc'><div class='pro'><h4>Hay</h4><p>✓ Driver kiểu mới</p><p>✓ Ít điện áp hơn bản cũ</p></div><div class='con'><h4>Lưu ý</h4><p>✗ Gọi vốn: ngày giao không đảm bảo</p><p>✗ Cần nguồn từ 5 V</p><p>✗ Chưa có bài đo</p></div></div><div class='body'>Notebookcheck cho rằng adapter USB-C cơ bản có thể <b>không đủ</b> lực.</div><div class='card'><img src='img/wire.jpg' style='max-height:200px'></div>",
+   "credit": "Ảnh minh họa: Pexels / Pixabay, không phải Genesis Pure"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Lạ, đắt, <span class='hl'>còn phải chờ.</span></div><div class='rule'></div><ol class='steps'><li>Driver áp điện thay cho nam châm và cuộn dây.</li><li>Gọi vốn 770–820 USD, bán lẻ dự kiến 1.200 USD.</li><li>Giao dự kiến 4/2027, cần nguồn từ 5 V.</li></ol><div class='hand' style='margin-top:30px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>"
+  }
+ ]
+}
