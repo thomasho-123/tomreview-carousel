@@ -1,0 +1,29 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (27/11/2026), dẫn hồ sơ FCC · Ảnh minh họa: Pixabay, không phải DJI RC Mini",
+ "image_license": "Pixabay Content License (pixabay.com/service/license-summary); ảnh id 6533164 (Paskvi), 8499903 (This_is_Engineering)",
+ "slides": [
+  {
+   "label": "PHỤ KIỆN SẮP RA",
+   "html": "<div class='kicker'>Lộ diện qua hồ sơ FCC</div><div class='title md'>Tay cầm drone bỏ túi, <span class='accent'>có màn hình riêng?</span></div><div class='sub'>(DJI RC Mini, đi cùng drone Neo 3)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:640px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: Paskvi / Pixabay, không phải DJI RC Mini"
+  },
+  {
+   "label": "LÀ GÌ",
+   "html": "<div class='num'>01</div><div class='title md'>Tay cầm cho <span class='hl'>drone Neo 3</span></div><div class='body'>Tên <b>RC Mini</b> từng lộ qua nhiều tin rò rỉ. Nay hồ sơ <b>FCC</b> của Mỹ xác nhận:</div><div class='pills'><span class='pill on'>Thiết kế</span><span class='pill on'>Tên gọi</span><span class='pill on'>Dung lượng pin</span></div><div class='card'><img src='img/s4.jpg' style='max-height:200px'></div>",
+   "credit": "Ảnh minh họa: This_is_Engineering / Pixabay, không phải Neo 3"
+  },
+  {
+   "label": "THÔNG SỐ",
+   "html": "<div class='num'>02</div><div class='title md'>Biết chắc gì, <span class='hl'>đoán được gì?</span></div><div class='pc'><div class='pro'><h4>Theo FCC</h4><p>✓ Pin 1.950 mAh</p><p>✓ 7,55 Wh</p><p>✓ Thiết kế, tên gọi</p></div><div class='con'><h4>Mới là đoán</h4><p>? Màn 1,97 inch</p><p>? Sáng 800 nit</p><p>? Pin giống Osmo Action 6</p></div></div><div class='note'><p>Màn hình: suy ra từ RC Mini AG</p><p>(bản chỉ bán ở Trung Quốc)</p></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Còn nhiều <span class='hl'>dấu hỏi</span></div><div class='pc'><div class='pro'><h4>Đã có</h4><p>✓ Hồ sơ FCC</p><p>✓ Ảnh rò rỉ</p></div><div class='con'><h4>Chưa có</h4><p>✗ Giá bán</p><p>✗ Ngày ra mắt</p><p>✗ Công bố từ DJI</p></div></div><div class='body'>Hồ sơ FCC <b>không xác nhận</b> sẽ bán ở Mỹ. Chứng nhận làm từ <b>12/2025</b>, một tháng sau khi DJI bị FCC đưa vào danh sách cấm nhập và bán drone mới. Notebookcheck cho rằng Neo 3 nhiều khả năng ra <b>năm 2027</b> (suy đoán).</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Có thật, <span class='hl'>nhưng chưa ra.</span></div><div class='rule'></div><ol class='steps'><li>RC Mini là tay cầm bỏ túi cho drone Neo 3.</li><li>FCC xác nhận pin 1.950 mAh (7,55 Wh).</li><li>Màn hình, giá, ngày bán: chưa chính thức.</li></ol><div class='hand' style='margin-top:30px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>"
+  }
+ ]
+}
