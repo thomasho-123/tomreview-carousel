@@ -1,0 +1,37 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (29/11/2026), dẫn JD.com qua IT Home · Ảnh minh họa: Pixabay, không phải màn hình Lecoo",
+ "image_license": "Pixabay Content License (pixabay.com/service/license-summary); ảnh id 4308538 (Alehandra13), 6692712 (Kanenori)",
+ "slides": [
+  {
+   "label": "MÀN HÌNH MỚI",
+   "html": "<div class='kicker'>Lenovo vừa bán ở Trung Quốc</div><div class='title md'>Màn hình 24,5 inch <span class='accent'>có pin, mang đi được?</span></div><div class='sub'>(Lenovo Lecoo AI Portable Smart Display)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:560px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: Alehandra13 / Pixabay, không phải màn hình Lecoo"
+  },
+  {
+   "label": "PIN & SẠC",
+   "html": "<div class='num'>01</div><div class='title md'>Pin <span class='hl'>96Wh</span>, xem video 4–5 giờ</div><div class='body'>Thời lượng do <b>Lenovo công bố</b>. Sạc được bằng:</div><div class='pills'><span class='pill on'>Adapter</span><span class='pill on'>Tẩu sạc ô tô</span><span class='pill on'>Trạm sạc dã ngoại</span><span class='pill on'>Pin dự phòng USB-C</span></div><div class='card'><img src='img/outdoor.jpg' style='max-height:220px'></div>",
+   "credit": "Ảnh minh họa: Kanenori / Pixabay, không phải màn hình Lecoo"
+  },
+  {
+   "label": "MÀN HÌNH & LOA",
+   "html": "<div class='num'>02</div><div class='title md'>Full HD, <span class='hl'>loa 20W</span> tích hợp</div><div class='pc'><div class='pro'><h4>Màn hình</h4><p>✓ 24,5 inch VA</p><p>✓ 1920×1080, 75Hz</p><p>✓ 350 nit, 92% sRGB</p><p>✓ Phủ nhám chống chói</p></div><div class='con'><h4>Âm thanh</h4><p>♪ 2 loa 10W</p><p>♪ Thêm màng bass riêng</p><p>♪ Jack 3.5 mm, Bluetooth</p></div></div><div class='note'><p>Chứng nhận ánh sáng xanh thấp TÜV SÜD</p></div>"
+  },
+  {
+   "label": "AI & MÀN PHỤ",
+   "html": "<div class='num'>03</div><div class='title md'>Có AI, <span class='hl'>cắm laptop được</span></div><div class='body'>Chạy <b>Lenovo AIOS 3.0</b> với 7 chế độ, từ trợ lý ảo, giải trí đến học cho trẻ nhỏ.</div><div class='note'><p>🔎 Tìm phim theo tên, diễn viên,</p><p>câu thoại hoặc mô tả nội dung</p></div><div class='pills'><span class='pill on'>Cổng HDMI: làm màn hình phụ cho laptop</span></div>"
+  },
+  {
+   "label": "GIÁ BÁN",
+   "html": "<div class='num'>04</div><div class='title md'>Từ <span class='hl'>1.599 tệ</span></div><div class='body'>Bán trên <b>JD.com</b> từ 0h ngày <b>25/11</b>. Quy đổi USD theo Notebookcheck.</div><div class='bars'><div class='lab'>Giá đề xuất</div><div class='bar'><div class='f' style='width:100%'>1.799 tệ ≈ 269 USD</div></div><div class='lab'>Giá cho người mua sớm</div><div class='bar'><div class='f' style='width:89%'>1.599 tệ ≈ 239 USD</div><div style='flex:1'></div></div></div><div class='note'><p>Đánh giá đơn hàng: tặng thẻ quà 100 tệ</p></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Còn <span class='hl'>nhiều điều chưa rõ</span></div><div class='pc'><div class='pro'><h4>Được</h4><p>✓ Pin lớn 96Wh</p><p>✓ Nhiều cách sạc</p><p>✓ Kiêm màn phụ HDMI</p></div><div class='con'><h4>Thiếu</h4><p>✗ Chỉ bán ở Trung Quốc</p><p>✗ Chưa công bố chip, RAM</p><p>✗ Chưa rõ bộ nhớ, Wi-Fi</p></div></div><div class='body'>Lenovo <b>chưa có kế hoạch</b> bán ra ngoài Trung Quốc. Nặng 4,8 kg nên “mang đi” vẫn là xách tay, không bỏ balo.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Màn hình kiêm <span class='hl'>TV có pin.</span></div><div class='rule'></div><ol class='steps'><li>24,5 inch Full HD, pin 96Wh, xem 4–5 giờ.</li><li>Có AI tìm phim, loa 20W, cổng HDMI.</li><li>1.599–1.799 tệ, hiện chỉ bán ở Trung Quốc.</li></ol><div class='hand' style='margin-top:30px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>"
+  }
+ ]
+}
