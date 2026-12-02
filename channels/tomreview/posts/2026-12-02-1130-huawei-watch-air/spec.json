@@ -1,0 +1,33 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (30/11/2026), dẫn Huawei · Ảnh minh họa: Pixabay, không phải Huawei Watch Air",
+ "image_license": "Pixabay Content License (pixabay.com/service/license-summary); ảnh id 1736683 (josemiguels)",
+ "slides": [
+  {
+   "label": "ĐỒNG HỒ",
+   "html": "<div class='kicker'>Huawei xác nhận bán toàn cầu</div><div class='title md'>Đồng hồ titan <span class='accent'>mỏng chỉ 6,9 mm?</span></div><div class='sub'>(Huawei Watch Air)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:600px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: josemiguels / Pixabay, không phải Huawei Watch Air"
+  },
+  {
+   "label": "ĐỘ MỎNG",
+   "html": "<div class='num'>01</div><div class='title md'>Dày <span class='hl'>6,9 mm</span>, nặng 27&nbsp;g</div><div class='bars'><div class='lab'>Apple Watch Series 12</div><div class='bar'><div class='f' style='width:100%'>9,7 mm</div></div><div class='lab'>Huawei Watch Air</div><div class='bar'><div class='f' style='width:71%'>6,9 mm</div><div style='flex:1'></div></div></div><div class='body'>Theo bài báo, Watch Air mỏng hơn <b>Watch 6 Pro</b> của chính Huawei khoảng <b>33–39%</b>. Vỏ làm bằng <b>hợp kim titan</b>.</div>"
+  },
+  {
+   "label": "MÀN HÌNH",
+   "html": "<div class='num'>02</div><div class='title md'>Màn 1,92 inch, <span class='hl'>tới 3.500 nit</span></div><div class='body'>Màn <b>LTPO AMOLED</b>, viền chỉ <b>1,4 mm</b> ở cả bốn cạnh. Mức sáng 3.500 nit là <b>số Huawei công bố</b>.</div><div class='pills'><span class='pill on'>LTPO AMOLED</span><span class='pill on'>Viền 1,4 mm</span><span class='pill on'>Vỏ titan</span></div><div class='body' style='margin-top:30px'>Màu cho thị trường quốc tế:</div><div class='pills'><span class='pill'>Đen</span><span class='pill'>Vàng</span><span class='pill'>Bạc</span></div>"
+  },
+  {
+   "label": "LỊCH BÁN",
+   "html": "<div class='num'>03</div><div class='title md'>Bán ở Trung Quốc <span class='hl'>2.499 tệ</span></div><div class='body'>Khoảng <b>375 USD</b> theo quy đổi của bài báo.</div><ol class='steps'><li>Ngày 24/11 ra mắt ở Trung Quốc.</li><li>Ngày 10/12 có vẻ ra mắt toàn cầu ở sự kiện \"Widen The Wow\".</li><li>Huawei cho biết mở bán 16/12, lúc 14:00 giờ Việt Nam.</li></ol><div class='pills'><span class='pill on'>🎁 Đặt trước tặng Huawei Scale 3</span></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Vài điều <span class='hl'>chưa rõ</span></div><div class='pc'><div class='pro'><h4>Đã biết</h4><p>✓ Dày 6,9 mm, nặng 27 g</p><p>✓ Màn 1,92 inch, 3.500 nit</p><p>✓ Vỏ titan, 3 màu</p></div><div class='con'><h4>Chưa rõ</h4><p>✗ Pin 350 mAh dùng bao lâu</p><p>✗ Giá ngoài Trung Quốc</p><p>✗ Có về Việt Nam không</p></div></div><div class='body'>Pin chỉ <b>350 mAh</b> và bài báo <b>không nêu</b> thời lượng pin. Ngày 10/12 là cách đọc của tác giả bài báo, chưa phải lịch chính thức.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Mỏng thật, <span class='hl'>pin còn là ẩn số.</span></div><div class='rule'></div><ol class='steps'><li>Dày 6,9 mm, nặng 27 g, vỏ titan.</li><li>Màn 1,92 inch, Huawei nói sáng tới 3.500 nit.</li><li>Giá Trung Quốc 2.499 tệ, giá quốc tế chưa có.</li></ol><div class='card'><img src='img/cover.jpg' style='max-height:220px'></div><div class='hand' style='margin-top:20px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>",
+   "credit": "Ảnh minh họa: josemiguels / Pixabay, không phải Huawei Watch Air"
+  }
+ ]
+}
