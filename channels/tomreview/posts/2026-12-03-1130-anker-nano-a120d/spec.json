@@ -1,0 +1,33 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (02/12/2026), dẫn Weibo của Anker · Ảnh minh họa: Pixabay, không phải Anker Nano A120D",
+ "image_license": "Pixabay Content License (pixabay.com/service/license-summary); ảnh id 6920457 (8618939), 7036075 (Eugene_Brennan). Không dùng ảnh Anker: chỉ công bố qua Weibo, không có press kit ghi rõ cho phép dùng ảnh. Canva tạo được 1 ảnh (MAHco03xV6c) nhưng quota cooldown nên không xuất được.",
+ "slides": [
+  {
+   "label": "CỦ SẠC ĐỂ BÀN",
+   "html": "<div class='kicker'>Anker vừa ra mắt ở Trung Quốc</div><div class='title md'>Sạc 6 máy cùng lúc, <span class='accent'>có cả 2 dây rút?</span></div><div class='sub'>(Anker Nano A120D, 160W)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:640px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: 8618939 / Pixabay, không phải Anker Nano A120D"
+  },
+  {
+   "label": "CÁC CỔNG SẠC",
+   "html": "<div class='num'>01</div><div class='title md'>Tổng <span class='hl'>160W</span>, chia cho 6 máy</div><div class='bars'><div class='lab'>Mỗi cáp rút ở cạnh trái (có 2 cáp)</div><div class='bar'><div class='f' style='width:100%'>100W</div></div><div class='lab'>Cổng USB-C thứ nhất</div><div class='bar'><div class='f' style='width:100%'>100W</div></div><div class='lab'>Cổng USB-C thứ hai</div><div class='bar'><div class='f' style='width:22%'>15W</div><div style='flex:1'></div></div><div class='lab'>Mỗi cổng USB-A (có 2 cổng)</div><div class='bar'><div class='f' style='width:20%'>12W</div><div style='flex:1'></div></div></div>"
+  },
+  {
+   "label": "MÀN HÌNH & APP",
+   "html": "<div class='num'>02</div><div class='title md'>Có màn hình, <span class='hl'>xem được trên app</span></div><div class='body'>Màn hình mặt trước hiện <b>trạng thái sạc</b>. Theo Anker, xem được công suất qua <b>ứng dụng đi kèm</b>; PowerIQ 5.0 tự nhận máy và chỉnh công suất.</div><div class='pills'><span class='pill'>PD</span><span class='pill'>PPS</span><span class='pill'>SCP</span><span class='pill'>QC</span><span class='pill'>Apple AVS</span></div><div class='pills'><span class='pill on'>128 × 102,46 × 54,26 mm</span><span class='pill on'>Đen / Trắng</span></div>"
+  },
+  {
+   "label": "SO VỚI BẢN LỚN",
+   "html": "<div class='num'>03</div><div class='title md'>Bản <span class='hl'>thu nhỏ</span> của trạm 250W</div><div class='bars'><div class='lab'>Anker Prime 250W (6 cổng)</div><div class='bar'><div class='f' style='width:100%'>250W</div></div><div class='lab'>Anker Nano A120D (mới)</div><div class='bar'><div class='f' style='width:64%'>160W</div><div style='flex:1'></div></div></div><div class='body'>Nhỏ hơn, đổi lại <b>tổng công suất thấp hơn</b>.</div><div class='pills'><span class='pill on'>Prime: 6 cổng</span><span class='pill on'>A120D: 4 cổng + 2 cáp rút</span></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Vài điều <span class='hl'>cần biết</span></div><div class='pc'><div class='pro'><h4>Được</h4><p>✓ 6 máy cùng lúc</p><p>✓ 2 cáp rút tới 100W</p><p>✓ Có màn hình + app</p></div><div class='con'><h4>Thiếu</h4><p>✗ Chưa có tin bán quốc tế</p><p>✗ Chưa rõ cân nặng</p><p>✗ 2 USB-A chỉ 12W</p></div></div><div class='body'>Cộng các cổng lại <b>vượt 160W</b>, nên khi cắm nhiều máy, công suất sẽ phải chia. Bài viết <b>không nói rõ</b> cách chia ra sao.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Gọn bàn, <span class='hl'>đủ cho laptop.</span></div><div class='rule'></div><ol class='steps'><li>Tổng 160W, sạc 6 thiết bị cùng lúc.</li><li>2 cáp rút tới 100W, có màn hình và app.</li><li>559 tệ (~84 USD), mới bán ở Trung Quốc.</li></ol><div class='card'><img src='img/cover.jpg' style='max-height:170px'></div><div class='hand' style='margin-top:20px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>",
+   "credit": "Ảnh minh họa: 8618939 / Pixabay, không phải Anker Nano A120D"
+  }
+ ]
+}
