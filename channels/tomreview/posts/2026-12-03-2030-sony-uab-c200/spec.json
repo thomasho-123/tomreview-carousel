@@ -1,0 +1,34 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (02/12/2026), dẫn thông cáo Sony · Ảnh minh họa: Pixabay, không phải Sony UAB-C200",
+ "image_license": "Pixabay Content License (pixabay.com/service/license-summary); ảnh id 791078 (kaboompics), 1859843 (qimono). Không dùng ảnh Sony: không đọc được trang sony.co.uk/presscentre (fetch bị từ chối) nên không xác minh được câu cho phép dùng ảnh. Canva tạo được 1 ảnh (MAHcrM8U4xc) nhưng generate-image thứ 2 và create-design đều báo quota cooldown nên không xuất được.",
+ "slides": [
+  {
+   "label": "PHỤ KIỆN ÂM THANH",
+   "html": "<div class='kicker'>Sony vừa công bố</div><div class='title md'>Cổng USB-C ra jack 3.5 mm, <span class='accent'>mang chất âm Walkman?</span></div><div class='sub'>(Sony UAB-C200, USB DAC)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:640px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: kaboompics / Pixabay, không phải Sony UAB-C200"
+  },
+  {
+   "label": "NÓ LÀ GÌ",
+   "html": "<div class='num'>01</div><div class='title md'>Cho máy <span class='hl'>không còn jack tai nghe</span></div><div class='body'>Một bộ <b>USB DAC</b> nhỏ gọn: cắm vào cổng <b>USB-C</b> của điện thoại, tablet hoặc PC, đầu kia là <b>jack 3.5 mm</b> để cắm tai nghe có dây.</div><div class='pills'><span class='pill on'>USB-C → 3.5 mm</span><span class='pill on'>Điện thoại · Tablet · PC</span></div><div class='card'><img src='img/plug.jpg' style='max-height:155px'></div>",
+   "credit": "Ảnh minh họa: qimono / Pixabay, không phải Sony UAB-C200"
+  },
+  {
+   "label": "SONY NÓI GÌ",
+   "html": "<div class='num'>02</div><div class='title md'>Công nghệ <span class='hl'>thừa hưởng từ Walkman</span></div><ol class='steps'><li>Phát nhạc Hi-Res tới 384 kHz/32-bit PCM.</li><li>Dây tách đường tín hiệu âm thanh khỏi mass nguồn.</li><li>Đầu cắm USB mạ vàng để giảm điện trở tiếp xúc.</li></ol><div class='body'>Hai ý sau là <b>Sony công bố</b>, bài báo chưa đo thử.</div>"
+  },
+  {
+   "label": "GIÁ & NGÀY BÁN",
+   "html": "<div class='num'>03</div><div class='title md'>Giá <span class='hl'>dưới 50 USD</span></div><div class='bars'><div class='lab'>Châu Âu: giá đề xuất, bán từ tháng 12/2026</div><div class='bar'><div class='f' style='width:78%'>35 €</div><div style='flex:1'></div></div><div class='lab'>Mỹ: dự kiến giao hàng từ tháng 1</div><div class='bar'><div class='f' style='width:100%'>45 USD</div></div></div><div class='body'>Hai mức giá khác đơn vị tiền, <b>chỉ để tham khảo</b>. Bài báo <b>chưa nhắc</b> giá ở châu Á hay Việt Nam.</div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Vài điều <span class='hl'>cần biết</span></div><div class='pc'><div class='pro'><h4>Được</h4><p>✓ Hi-Res tới 384 kHz</p><p>✓ Giá rẻ (35 € / 45 USD)</p><p>✓ Dùng cả phone lẫn PC</p></div><div class='con'><h4>Thiếu</h4><p>✗ Chưa rõ chip DAC</p><p>✗ Chưa có công suất ra</p><p>✗ Chưa rõ kích thước</p></div></div><div class='body'>Muốn nghe <b>Hi-Res</b> thì cả <b>tai nghe</b> lẫn <b>file nhạc/dịch vụ</b> cũng phải hỗ trợ. Âm thanh hay hơn hay không, phải chờ <b>đánh giá thực tế</b>.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Nhỏ, rẻ, <span class='hl'>đáng để ý.</span></div><div class='rule'></div><ol class='steps'><li>USB-C ra jack 3.5 mm, Hi-Res tới 384 kHz/32-bit.</li><li>Công nghệ thừa hưởng từ Walkman, theo Sony.</li><li>35 € ở châu Âu (12/2026), 45 USD ở Mỹ (tháng 1).</li></ol><div class='card'><img src='img/cover.jpg' style='max-height:200px'></div><div class='hand' style='margin-top:20px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>",
+   "credit": "Ảnh minh họa: kaboompics / Pixabay, không phải Sony UAB-C200"
+  }
+ ]
+}
