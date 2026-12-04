@@ -1,0 +1,33 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (04/12/2026), dẫn thông tin Anker · Ảnh minh họa: Pexels / Pixabay, không phải ảnh tai nghe soundcore",
+ "image_license": "Pixabay Content License (pixabay.com/service/license-summary); ảnh id 1850119 (Pexels). Không dùng ảnh Anker: chỉ tìm thấy Terms of Use của cửa hàng soundcore.com/anker.com, không thấy newsroom/press kit ghi rõ cho phép dùng ảnh. Canva tạo được 1 ảnh (MAHcxI5NgCU) nhưng generate-image thứ 2 và create-design đều báo quota cooldown nên không xuất được.",
+ "slides": [
+  {
+   "label": "TAI NGHE MỚI",
+   "html": "<div class='kicker'>Anker vừa mở đặt trước</div><div class='title md'>Tai nghe có chip AI, <span class='accent'>hộp sạc có màn hình?</span></div><div class='sub'>(soundcore Liberty 5 Pro Max, bản Tomorrowland)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:570px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: Pexels / Pixabay, không phải tai nghe soundcore"
+  },
+  {
+   "label": "NÓ LÀ GÌ",
+   "html": "<div class='num'>01</div><div class='title md'>Bản giới hạn <span class='hl'>hợp tác Tomorrowland</span></div><div class='body'>Tai nghe <b>đen</b>: chữ Anker <b>vàng</b> bên trái, logo Tomorrowland bên phải. Hộp sạc có <b>viền vàng</b>, khắc dòng chữ <b>\"Live, Love, Unite\"</b>.</div><div class='swatches' style='margin-top:20px'>[[swatch #111111 Đen]][[swatch #C9A24A Vàng]]</div><div class='pills'><span class='pill on'>3 hình nền riêng (qua app)</span><span class='pill on'>Màn AMOLED 1,78 inch</span></div>"
+  },
+  {
+   "label": "ANKER NÓI GÌ",
+   "html": "<div class='num'>02</div><div class='title md'>Chip AI <span class='hl'>Thus</span> làm được gì?</div><ol class='steps'><li>Chống ồn chủ động (ANC), gọi điện rõ cả ở nơi ồn.</li><li>Ghi âm bằng AI, tự chép lời và tóm tắt.</li><li>Màn cảm ứng 1,78 inch để chỉnh ANC.</li></ol><div class='pills'><span class='pill on'>Dolby Atmos</span><span class='pill'>Lời hãng, chưa đo thử</span></div>"
+  },
+  {
+   "label": "GIÁ & NGÀY GIAO",
+   "html": "<div class='num'>03</div><div class='title md'>Đắt hơn bản thường <span class='hl'>20 USD</span></div><div class='bars'><div class='lab'>Bản thường (Liberty 5 Pro Max)</div><div class='bar'><div class='f' style='width:92%'>229,99 USD</div><div style='flex:1'></div></div><div class='lab'>Bản Tomorrowland (giá ở Mỹ)</div><div class='bar'><div class='f' style='width:100%'>249,99 USD</div></div></div><div class='body'>Đặt trước qua <b>Amazon</b> hoặc cửa hàng soundcore. Anker hẹn giao <b>chậm nhất 9/12</b>. Lễ hội Tomorrowland ở châu Á mở màn tại <b>Thái Lan ngày 11/12</b>.</div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Vài điều <span class='hl'>cần biết</span></div><div class='pc'><div class='pro'><h4>Được</h4><p>✓ Thiết kế riêng</p><p>✓ Hộp có màn hình</p><p>✓ Ghi âm AI</p></div><div class='con'><h4>Chưa rõ</h4><p>✗ Thời lượng pin</p><p>✗ Codec hỗ trợ</p><p>✗ Số lượng bán</p></div></div><div class='body'>Tai nghe bên trong <b>giống bản Liberty 5 Pro</b>. Theo đánh giá nhanh của <b>PCMag</b>, AirPods Pro 3 chống ồn <b>tốt hơn rõ</b>, còn máy của Anker có ANC <b>cạnh tranh</b>, âm thanh khá.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Khác ở <span class='hl'>vỏ ngoài.</span></div><div class='rule'></div><ol class='steps'><li>Bản Tomorrowland: đen viền vàng, 3 hình nền riêng.</li><li>Chip AI Thus, hộp sạc có màn 1,78 inch.</li><li>249,99 USD ở Mỹ, hơn bản thường 20 USD.</li></ol><div class='card'><img src='img/cover.jpg' style='max-height:220px'></div><div class='hand' style='margin-top:20px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>",
+   "credit": "Ảnh minh họa: Pexels / Pixabay, không phải tai nghe soundcore"
+  }
+ ]
+}
