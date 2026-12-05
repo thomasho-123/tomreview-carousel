@@ -1,0 +1,34 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (04/12/2026) · Ảnh minh họa: ClickerHappy, Monfocus / Pixabay, không phải ảnh Ugreen X575",
+ "image_license": "Pixabay Content License (pixabay.com/service/license-summary); ảnh id 2733068 (ClickerHappy), 2510244 (Monfocus). Không dùng ảnh hãng: newsroom Ugreen (ugreen.com/blogs/newsroom-*) không có câu ghi rõ cho phép dùng ảnh; ảnh trong bài gốc là ảnh hãng đăng lại trên Notebookcheck. Canva tạo được 1 ảnh (MAHc3J_waRs) nhưng generate-image thứ 2–3 và create-design báo quota cooldown nên không xuất được.",
+ "slides": [
+  {
+   "label": "MỚI RA MẮT",
+   "html": "<div class='kicker'>Vừa bán ở Mỹ và châu Âu</div><div class='title md'>Một củ sạc 65W, <span class='accent'>cắm được hơn 200 nước?</span></div><div class='sub'>(Ugreen Nexode 65W Universal Travel Charger, mã X575)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:600px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: ClickerHappy / Pixabay, không phải Ugreen X575"
+  },
+  {
+   "label": "NÓ LÀ GÌ",
+   "html": "<div class='num'>01</div><div class='title md'>4 kiểu chân cắm, <span class='hl'>xoay để đổi</span></div><div class='body'>Xoay nửa dưới của củ sạc để chọn chân cắm <b>Úc, Mỹ, Anh</b> hoặc <b>châu Âu</b>. Theo Ugreen, chuẩn Type A, C, G, I giúp máy dùng được ở <b>hơn 200 quốc gia</b>.</div><div class='pills'><span class='pill on'>AU</span><span class='pill on'>US</span><span class='pill on'>UK</span><span class='pill on'>EU</span></div><div class='card' style='margin-top:30px'><img src='img/plug.jpg' style='max-height:200px'></div>",
+   "credit": "Ảnh minh họa ổ cắm: Monfocus / Pixabay"
+  },
+  {
+   "label": "CỔNG SẠC",
+   "html": "<div class='num'>02</div><div class='title md'>2 USB-C + 1 USB-A, <span class='hl'>tối đa 65W</span></div><div class='bars'><div class='lab'>USB-C (cắm 1 mình)</div><div class='bar'><div class='f' style='width:100%'>65W</div></div><div class='lab'>USB-A (cắm 1 mình)</div><div class='bar'><div class='f' style='width:35%'>22,5W</div><div style='flex:1'></div></div><div class='lab'>Cắm cả 3: cổng USB-C thứ nhất</div><div class='bar'><div class='f' style='width:69%'>45W</div><div style='flex:1'></div></div><div class='lab'>Cắm cả 3: 2 cổng còn lại chia nhau</div><div class='bar'><div class='f' style='width:23%'>15W</div><div style='flex:1'></div></div></div>"
+  },
+  {
+   "label": "NẶNG, GIÁ",
+   "html": "<div class='num'>03</div><div class='title md'>Nặng <span class='hl'>158 g</span>, giá từ 49,99 euro</div><div class='pills'><span class='pill on'>GaN</span><span class='pill on'>USB PD 3.2</span><span class='pill on'>AVS</span><span class='pill'>Chống quá áp</span></div><div class='bars' style='margin-top:16px'><div class='lab'>Mỹ (Amazon)</div><div class='bar'><div class='f' style='width:100%'>69,99 USD</div></div><div class='lab'>Anh (Amazon)</div><div class='bar'><div class='f' style='width:72%'>49,99 bảng</div><div style='flex:1'></div></div><div class='lab'>Đức (Amazon)</div><div class='bar'><div class='f' style='width:72%'>49,99 euro</div><div style='flex:1'></div></div></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Đọc kỹ <span class='hl'>trước khi mua</span></div><div class='pc'><div class='pro'><h4>Được</h4><p>✓ 4 chân cắm trong 1 máy</p><p>✓ USB-C tới 65W</p><p>✓ Nặng 158 g</p></div><div class='con'><h4>Lưu ý</h4><p>✗ Cắm cả 3 cổng chỉ còn 45W + 15W</p><p>✗ Bài gốc không ghi kích thước</p><p>✗ Bài gốc không nhắc tới VN</p></div></div><div class='body'>Các thông số trên là <b>Ugreen công bố</b>, Notebookcheck chưa thử nghiệm thực tế.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Gọn cho người <span class='hl'>hay đi nước ngoài.</span></div><div class='rule'></div><ol class='steps'><li>Ugreen X575: 4 chân cắm AU/US/UK/EU, xoay để đổi.</li><li>2 USB-C tới 65W, 1 USB-A 22,5W, nặng 158 g.</li><li>Giá Amazon: 69,99 USD ở Mỹ, 49,99 euro ở Đức.</li></ol><div class='card'><img src='img/cover.jpg' style='max-height:170px'></div><div class='hand' style='margin-top:20px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>",
+   "credit": "Ảnh minh họa: ClickerHappy / Pixabay, không phải Ugreen X575"
+  }
+ ]
+}
