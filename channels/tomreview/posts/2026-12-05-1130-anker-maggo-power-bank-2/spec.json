@@ -1,0 +1,29 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (04/12/2026), dẫn cơ sở dữ liệu WPC · Ảnh minh họa: LYOO_JW / Pixabay, không phải Anker MagGo Power Bank 2",
+ "image_license": "Pixabay Content License (pixabay.com/service/license-summary); ảnh id 4396169 (LYOO_JW). Sản phẩm chưa công bố, ảnh trong bài gốc lấy từ hồ sơ Wireless Power Consortium nên không có press kit. Canva tạo được 1 ảnh (MAHc07ZretQ) nhưng generate-image thứ 2 và create-design đều báo quota cooldown nên không xuất được.",
+ "slides": [
+  {
+   "label": "TIN RÒ RỈ",
+   "html": "<div class='kicker'>Vừa lộ qua hồ sơ chứng nhận</div><div class='title md'>Pin MagGo đời mới của Anker <span class='accent'>có màn hình?</span></div><div class='sub'>(Anker MagGo Power Bank 2, chưa công bố chính thức)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:570px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: LYOO_JW / Pixabay, không phải pin Anker"
+  },
+  {
+   "label": "NÓ LÀ GÌ",
+   "html": "<div class='num'>01</div><div class='title md'>Lộ trong cơ sở dữ liệu <span class='hl'>WPC</span></div><div class='body'>WPC là tổ chức đứng sau chuẩn sạc không dây <b>Qi</b>. Hồ sơ số <b>25607</b> ghi tên <b>Anker MagGo Power Bank 2</b>, mã máy <b>A110Q</b>.</div><div class='pills'><span class='pill on'>Mã A110Q</span><span class='pill on'>Hồ sơ WPC 25607</span><span class='pill'>Chưa có trang bán</span></div><div class='body' style='margin-top:30px'>Theo Notebookcheck, đây có thể là bản nâng cấp của <b>MagGo Power Bank</b> đời đầu, ra mắt năm <b>2024</b>.</div>"
+  },
+  {
+   "label": "DỰ KIẾN CÓ GÌ",
+   "html": "<div class='num'>02</div><div class='title md'>Qi2 bản 2.2.1, <span class='hl'>dự kiến 25W</span></div><ol class='steps'><li>Sạc không dây Qi2, dự kiến tối đa 25W.</li><li>Màn hình nhỏ ở cạnh bên báo % pin còn lại.</li><li>Ít nhất 1 cổng USB-C.</li></ol><div class='body' style='margin-top:20px'>Vỏ <b>trắng</b>, một mặt có <b>vân xước</b> trừu tượng, viền <b>kim loại bạc</b>.</div><div class='pills'><span class='pill on'>Qi2 2.2.1</span><span class='pill on'>25W (dự kiến)</span><span class='pill'>Màn báo pin</span></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Mới là <span class='hl'>tin rò rỉ</span></div><div class='pc'><div class='pro'><h4>Đã thấy</h4><p>✓ Tên, mã A110Q</p><p>✓ Chứng nhận Qi2</p><p>✓ Vỏ trắng, viền bạc</p></div><div class='con'><h4>Chưa rõ</h4><p>✗ Dung lượng (mAh)</p><p>✗ Giá bán</p><p>✗ Ngày ra mắt</p></div></div><div class='body'>Notebookcheck cho rằng máy <b>có thể</b> bán ở <b>Nhật Bản hoặc Trung Quốc</b> trước, rồi mới tới Bắc Mỹ và châu Âu. Đây là suy đoán, chưa phải lời Anker.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Đáng chờ, <span class='hl'>chưa nên vội.</span></div><div class='rule'></div><ol class='steps'><li>MagGo Power Bank 2 (A110Q) lộ qua hồ sơ WPC.</li><li>Dự kiến: Qi2 25W, màn hình báo pin, USB-C.</li><li>Chưa có dung lượng, giá và ngày bán.</li></ol><div class='card'><img src='img/cover.jpg' style='max-height:180px'></div><div class='hand' style='margin-top:20px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>",
+   "credit": "Ảnh minh họa: LYOO_JW / Pixabay, không phải pin Anker"
+  }
+ ]
+}
