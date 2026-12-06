@@ -1,0 +1,38 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (05/12/2026), dẫn HiFiGo · Ảnh minh họa: CavalryLu, Taken / Pixabay, không phải FiiO BTR19",
+ "image_license": "Pixabay Content License (pixabay.com/service/license-summary); ảnh id 5066154 (CavalryLu), 672231 (Taken). fiio.com không có press kit/newsroom ghi rõ cho phép dùng ảnh (fiio.com/yhxy: nội dung thuộc sở hữu FiiO, cấm dùng khi chưa được phép; fiionews không có bài BTR19). Canva tạo được 1 ảnh (MAHc9D_6d14) nhưng generate-image thứ 2 và create-design báo quota cooldown.",
+ "slides": [
+  {
+   "label": "TAI NGHE CÓ DÂY",
+   "html": "<div class='kicker'>FiiO vừa ra mắt</div><div class='title md'>Cục DAC bỏ túi, <span class='accent'>công suất 1.500 mW?</span></div><div class='sub'>(FiiO BTR19, DAC + ampli Bluetooth)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:620px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: CavalryLu / Pixabay, không phải FiiO BTR19"
+  },
+  {
+   "label": "NÓ LÀ GÌ",
+   "html": "<div class='num'>01</div><div class='title md'>Biến tai nghe có dây <span class='hl'>thành không dây</span></div><div class='body'>Cắm tai nghe có dây vào BTR19, máy nhận nhạc từ điện thoại qua <b>Bluetooth</b>. Có <b>nam châm</b> để gắn lên điện thoại hỗ trợ MagSafe.</div><div class='pills'><span class='pill on'>Màn tròn 1,28 inch</span><span class='pill on'>Hiện ảnh bìa album</span><span class='pill'>Núm vặn âm lượng</span><span class='pill'>Thân nhôm · ~120,7 g</span></div>"
+  },
+  {
+   "label": "CÔNG SUẤT",
+   "html": "<div class='num'>02</div><div class='title md'>Gấp hơn <span class='hl'>2 lần đời trước</span></div><div class='body'>Cổng <b>4.4 mm</b> đạt <b>1.500 mW</b>/kênh ở chế độ Desktop (cấp nguồn USB ngoài). Cổng 3.5 mm: <b>500 mW</b>.</div><div class='bars'><div class='lab'>BTR19 · 4.4 mm</div><div class='bar'><div class='f' style='width:100%'>1.500 mW</div></div><div class='lab'>BTR17 · 4.4 mm</div><div class='bar'><div class='f' style='width:43%'>650</div><div style='flex:1'></div></div></div>"
+  },
+  {
+   "label": "BÊN TRONG",
+   "html": "<div class='num'>03</div><div class='title md'>Bluetooth 6.2, <span class='hl'>LDAC và aptX Lossless</span></div><div class='body'>Chip <b>Qualcomm QCC5181</b> (giữ từ BTR17), Bluetooth nâng từ 5.4 lên <b>6.2</b>. Giải mã bằng <b>2 chip ESS ES9027SPRO</b>, có <b>10 op-amp</b> của Texas Instruments.</div><div class='pills'><span class='pill on'>LDAC</span><span class='pill on'>aptX Lossless</span><span class='pill on'>aptX Adaptive</span><span class='pill'>LHDC V5</span><span class='pill'>LC3</span></div><div class='pills'><span class='pill on'>USB DAC 32-bit/768 kHz</span><span class='pill on'>DSD512</span></div>"
+  },
+  {
+   "label": "GIÁ VÀ PIN",
+   "html": "<div class='num'>04</div><div class='title md'><span class='hl'>265,99 USD</span> qua HiFiGo</div><div class='body'>Bán quốc tế qua cửa hàng <b>HiFiGo</b>. Hai màu <b>Carbon Black</b> và <b>Titanium Gold</b>.</div><div class='bars'><div class='lab'>Nghe nhạc LDAC (theo FiiO)</div><div class='bar'><div class='f' style='width:85%'>~8,5 giờ</div><div style='flex:1'></div></div><div class='lab'>Sạc đầy</div><div class='bar'><div class='f' style='width:20%'>≤ 2 giờ</div><div style='flex:1'></div></div></div><div class='pills'><span class='pill on'>HiFiGo</span><span class='pill'>Carbon Black</span><span class='pill'>Titanium Gold</span></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Con số 1.500 mW <span class='hl'>có điều kiện</span></div><div class='pc'><div class='pro'><h4>Được</h4><p>✓ Mạnh hơn BTR17 rõ rệt</p><p>✓ Codec Bluetooth đầy đủ</p><p>✓ Gắn nam châm lên máy</p></div><div class='con'><h4>Chưa rõ</h4><p>✗ 1.500 mW cần nguồn USB ngoài</p><p>✗ Không nêu tải (ohm)</p><p>✗ Không nêu dung lượng pin</p></div></div><div class='body'>Thời lượng pin và công suất là số liệu <b>FiiO đưa ra</b>. Bài chưa nói ngày bán hay giá ở Việt Nam.</div><div class='card'><img src='img/jack.jpg' style='max-height:130px'></div>",
+   "credit": "Ảnh minh họa: Taken / Pixabay"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Nhỏ, mạnh, <span class='hl'>không rẻ.</span></div><div class='rule'></div><ol class='steps'><li>DAC + ampli Bluetooth, màn tròn, gắn nam châm.</li><li>4.4 mm tới 1.500 mW ở chế độ Desktop.</li><li>265,99 USD qua HiFiGo, pin ~8,5 giờ LDAC.</li></ol><div class='card'><img src='img/cover.jpg' style='max-height:170px'></div><div class='hand' style='margin-top:20px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>",
+   "credit": "Ảnh minh họa: CavalryLu / Pixabay, không phải FiiO BTR19"
+  }
+ ]
+}
