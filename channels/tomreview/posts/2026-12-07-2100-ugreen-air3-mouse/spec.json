@@ -1,0 +1,34 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (06/12/2026) · Ảnh minh họa: mondraphotography, konsangjira / Pixabay, không phải chuột Ugreen Air 3",
+ "image_license": "Pixabay Content License (pixabay.com/service/license-summary); ảnh id 4155655 (mondraphotography), 5071612 (konsangjira). Không dùng ảnh hãng: ảnh trong bài gốc ghi 'ⓘ Ugreen' trên Notebookcheck, nguồn hãng là trang sản phẩm lulian.cn và JD.com, newsroom Ugreen không có câu ghi rõ cho phép dùng ảnh (đã kiểm tra các lần trước). Canva tạo được 1 ảnh (MAHdDOpTWGI) nhưng generate-image thứ 2–3 và create-design báo quota cooldown nên không xuất được. Loại ảnh Pixabay 2982270 vì có logo Logitech/Asus/Nikon.",
+ "slides": [
+  {
+   "label": "MỚI LÊN KỆ",
+   "html": "<div class='kicker'>Vừa bán ở Trung Quốc</div><div class='title md'>Chuột không dây 75&nbsp;g, <span class='accent'>giá chỉ 99 tệ?</span></div><div class='sub'>(Ugreen Air 3, mã M520)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:640px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: mondraphotography / Pixabay, không phải chuột Ugreen"
+  },
+  {
+   "label": "KẾT NỐI",
+   "html": "<div class='num'>01</div><div class='title md'>Đầu thu <span class='hl'>USB-C</span>, nhớ 3 máy</div><div class='body'>Có <b>Bluetooth 5.2</b> và đầu thu <b>2.4GHz cổng Type-C</b>. Đầu thu nhỏ, cất được <b>ngay trong thân chuột</b>. Kết nối tối đa <b>3 thiết bị</b>, chuyển qua lại được.</div><div class='pills'><span class='pill on'>Windows</span><span class='pill on'>Mac</span><span class='pill on'>Android</span><span class='pill on'>iOS</span></div><div class='card'><img src='img/cafe.jpg' style='max-height:240px'></div>",
+   "credit": "Ảnh minh họa: konsangjira / Pixabay, không phải chuột Ugreen"
+  },
+  {
+   "label": "PIN & THÔNG SỐ",
+   "html": "<div class='num'>02</div><div class='title md'>Pin sạc, <span class='hl'>tới 250 giờ</span></div><div class='body'>Pin sạc lại qua <b>cổng USB-C ở mặt trước</b>, Ugreen ghi dùng tới <b>250 giờ</b> mỗi lần sạc.</div><div class='bars'><div class='lab'>DPI: 5 mức chỉnh</div><div class='bar'><div class='f' style='width:100%'>800 · 1200 · 2000 · 3200 · 4000</div></div><div class='lab'>Tiếng bấm (Ugreen công bố)</div><div class='bar'><div class='f' style='width:45%'>~39 dB</div><div style='flex:1'></div></div></div><div class='pills' style='margin-top:20px'><span class='pill on'>75 g</span><span class='pill on'>Click êm</span><span class='pill on'>1 nút tùy chỉnh</span></div>"
+  },
+  {
+   "label": "SO VỚI LOGITECH",
+   "html": "<div class='num'>03</div><div class='title md'>Đối thủ của <span class='hl'>Pebble&nbsp;2?</span></div><div class='body'>Notebookcheck cho rằng Air 3 <b>có vẻ nhắm tới</b> Logitech Pebble 2 M350s.</div><div class='pc'><div class='pro'><h4>Ugreen Air 3</h4><p>✓ Pin sạc USB-C</p><p>✓ Kèm đầu thu USB-C</p><p>✓ 99 tệ (~15 USD)</p></div><div class='con'><h4>Pebble 2 M350s</h4><p>• 1 pin AAA, tới 2 năm</p><p>• Đầu thu Logi Bolt mua riêng 14,99 USD</p><p>• Amazon: 19,99 USD</p></div></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Đọc kỹ <span class='hl'>trước khi mua</span></div><div class='pc'><div class='pro'><h4>Được</h4><p>✓ Nhẹ 75 g, click êm</p><p>✓ 3 máy, đầu thu USB-C</p><p>✓ Pin sạc tới 250 giờ</p></div><div class='con'><h4>Lưu ý</h4><p>✗ Mới bán ở Trung Quốc (JD.com)</p><p>✗ Chưa rõ dung lượng pin, kích thước, màu</p><p>✗ Không nhắc tới VN</p></div></div><div class='body'>Độ êm, cảm biến, thời lượng pin là <b>thông số Ugreen công bố</b>, bài gốc chưa thử thực tế.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Chuột nhỏ cho <span class='hl'>người hay mang laptop.</span></div><div class='rule'></div><ol class='steps'><li>Ugreen Air 3: 75 g, Bluetooth 5.2 + đầu thu USB-C.</li><li>Pin sạc USB-C, tới 250 giờ, DPI tới 4000.</li><li>99 tệ (~15 USD), hiện bán ở Trung Quốc.</li></ol><div class='card'><img src='img/cover.jpg' style='max-height:180px'></div><div class='hand' style='margin-top:20px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>",
+   "credit": "Ảnh minh họa: mondraphotography / Pixabay, không phải chuột Ugreen"
+  }
+ ]
+}
