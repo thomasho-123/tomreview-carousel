@@ -1,0 +1,33 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (06/12/2026) · Ảnh minh họa: StockSnap / Pixabay, không phải ảnh củ sạc Ugreen",
+ "image_license": "Pixabay Content License (pixabay.com/service/license-summary); ảnh id 2562110 (StockSnap). Không dùng ảnh hãng: newsroom Ugreen không có câu ghi rõ cho phép dùng ảnh (đã kiểm tra các lần trước); ảnh trong bài gốc ghi 'ⓘ Ugreen' trên Notebookcheck nên không dùng. Canva tạo được 1 ảnh (MAHdA5z-J3Y) nhưng generate-image thứ 2 và create-design báo quota cooldown nên không xuất được.",
+ "slides": [
+  {
+   "label": "MỚI LÊN KỆ",
+   "html": "<div class='kicker'>Vừa bán ở Mỹ và Đức</div><div class='title md'>Củ sạc du lịch 67W <span class='accent'>có cả màn hình?</span></div><div class='sub'>(Ugreen 67W Universal Charger 3-in-1)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:620px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: StockSnap / Pixabay, không phải củ sạc Ugreen"
+  },
+  {
+   "label": "NÓ LÀ GÌ",
+   "html": "<div class='num'>01</div><div class='title md'>1 củ sạc, <span class='hl'>4 kiểu chân cắm</span></div><div class='body'>Có sẵn chân cắm <b>Mỹ, Úc, châu Âu, Anh</b> (chuẩn Type A, C, G, I) trong một đầu đổi được. Theo bài gốc, máy dùng được ở <b>hơn 200 quốc gia</b>, điện vào <b>100–275V</b>.</div><div class='pills'><span class='pill on'>US</span><span class='pill on'>AU</span><span class='pill on'>EU</span><span class='pill on'>UK</span></div><div class='body' style='margin-top:24px'>Màn hình nhỏ hiện <b>cổng đang chạy, điện áp, nhiệt độ</b>… Bài gốc không ghi kích thước màn.</div>"
+  },
+  {
+   "label": "CỔNG SẠC",
+   "html": "<div class='num'>02</div><div class='title md'>2 USB-C + 1 USB-A, <span class='hl'>tối đa 67W</span></div><div class='bars'><div class='lab'>Mỗi cổng USB-C (cắm 1 mình)</div><div class='bar'><div class='f' style='width:100%'>67W</div></div><div class='lab'>Cổng USB-A</div><div class='bar'><div class='f' style='width:34%'>22,5W</div><div style='flex:1'></div></div></div><div class='pills' style='margin-top:20px'><span class='pill on'>USB PD 3.2</span><span class='pill on'>PPS</span><span class='pill on'>AVS</span></div><div class='body'>Sạc nhanh laptop, điện thoại tương thích, kể cả <b>iPhone 18 Pro</b>. Tác giả: 67W <b>đủ cho đa số laptop mỏng nhẹ</b>.</div>"
+  },
+  {
+   "label": "GIÁ, SO SÁNH",
+   "html": "<div class='num'>03</div><div class='title md'>Rẻ hơn bản Anker <span class='hl'>10 USD</span></div><div class='bars'><div class='lab'>Ugreen 67W (Amazon Mỹ)</div><div class='bar'><div class='f' style='width:87%'>69,99 USD</div><div style='flex:1'></div></div><div class='lab'>Anker Nano 100W (Amazon Mỹ)</div><div class='bar'><div class='f' style='width:100%'>79,99 USD</div></div><div class='lab'>Ugreen 67W (Amazon Đức)</div><div class='bar'><div class='f' style='width:70%'>55,99 euro</div><div style='flex:1'></div></div></div><div class='body' style='margin-top:24px'>Đổi lại, Anker có <b>thêm 1 cổng USB-C</b> và <b>100W</b>.</div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Đọc kỹ <span class='hl'>trước khi mua</span></div><div class='pc'><div class='pro'><h4>Được</h4><p>✓ 4 kiểu chân cắm</p><p>✓ USB-C tới 67W</p><p>✓ Có màn hình theo dõi</p></div><div class='con'><h4>Lưu ý</h4><p>✗ Không ghi công suất khi cắm cả 3 cổng</p><p>✗ Không ghi cân nặng, kích thước</p><p>✗ Không nhắc tới VN</p></div></div><div class='body'>Máy bán ở Trung Quốc <b>3 tháng trước</b>, nay mới sang Mỹ và Đức. Thông số do <b>Ugreen công bố</b>, Notebookcheck chưa thử thực tế.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Thêm lựa chọn cho <span class='hl'>người hay đi xa.</span></div><div class='rule'></div><ol class='steps'><li>Ugreen 67W: chân cắm US/AU/EU/UK, có màn hình.</li><li>2 USB-C tới 67W, 1 USB-A 22,5W.</li><li>69,99 USD ở Mỹ, 55,99 euro ở Đức, rẻ hơn Anker 10 USD.</li></ol><div class='card'><img src='img/cover.jpg' style='max-height:170px'></div><div class='hand' style='margin-top:20px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>",
+   "credit": "Ảnh minh họa: StockSnap / Pixabay, không phải củ sạc Ugreen"
+  }
+ ]
+}
