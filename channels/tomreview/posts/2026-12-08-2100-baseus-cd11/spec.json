@@ -1,0 +1,34 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (08/12/2026), dẫn trang bán Baseus trên JD.com · Ảnh minh họa: markusspiske, denvit / Pixabay, không phải Baseus EnerCore CD11",
+ "image_license": "Pixabay Content License; ảnh id 1794616 (markusspiske), 1281041 (denvit). Không dùng ảnh hãng: baseus.com/pages/newsroom không có press kit CD11, Terms of Service baseus.com cấm 'Show any material from the Service in public' và không có câu cho phép dùng cho báo chí. Canva tạo được 1 ảnh (MAHdJN_n7zs) nhưng create-design báo quota cooldown, generate-image thứ 2 lỗi nên không xuất được.",
+ "slides": [
+  {
+   "label": "SẠC ĐỂ BÀN",
+   "html": "<div class='kicker'>Ổ cắm + củ sạc + cáp + đế sạc</div><div class='title md'>Một cục gom <span class='accent'>7 thứ sạc trên bàn?</span></div><div class='sub'>(Baseus EnerCore CD11, bán ở Trung Quốc)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:600px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: markusspiske / Pixabay, không phải Baseus EnerCore CD11"
+  },
+  {
+   "label": "CÓ GÌ BÊN TRONG",
+   "html": "<div class='num'>01</div><div class='title md'>Đếm đủ <span class='hl'>7 chỗ cắm</span></div><div class='body'>Baseus gọi đây là <b>trạm sạc để bàn 7 trong 1</b>, dùng chip <b>GaN</b>. Theo bài báo, máy có:</div><div class='pills'><span class='pill on'>2 ổ điện AC</span><span class='pill on'>2 cổng USB-C</span><span class='pill on'>1 cổng USB-A</span><span class='pill on'>1 cáp USB-C rút</span><span class='pill on'>1 đế sạc không dây</span></div><div class='body' style='margin-top:20px'><i>Bài gốc không liệt kê từng món; danh sách trên là Tom tự đếm từ mô tả.</i></div>"
+  },
+  {
+   "label": "CÔNG SUẤT",
+   "html": "<div class='num'>02</div><div class='title md'>Mỗi cổng <span class='hl'>sạc mạnh cỡ nào?</span></div><div class='bars'><div class='lab'>USB-C (dùng 1 cổng)</div><div class='bar'><div class='f' style='width:100%'>67 W</div></div><div class='lab'>USB-A</div><div class='bar'><div class='f' style='width:45%'>30 W</div><div style='flex:1'></div></div><div class='lab'>Đế sạc không dây</div><div class='bar'><div class='f' style='width:22%'>2,5W</div><div style='flex:1'></div></div></div><div class='pills' style='margin-top:20px'><span class='pill on'>PD 3.0</span><span class='pill on'>PPS</span><span class='pill on'>QC 3.0</span><span class='pill on'>Huawei 66W</span><span class='pill on'>Xiaomi 67W</span></div>"
+  },
+  {
+   "label": "CÁP RÚT & AN TOÀN",
+   "html": "<div class='num'>03</div><div class='title md'>Cáp rút <span class='hl'>20.000 lần</span></div><div class='body'>Cáp <b>USB-C bện dù</b> rút ra từ thân máy, Baseus nói cơ chế rút chịu được <b>20.000 lần kéo</b>.</div><div class='card'><img src='img/cable.jpg' style='max-height:200px'></div><div class='pills'><span class='pill on'>Chống sét lan 300J</span><span class='pill on'>Màn che ổ cắm cho trẻ</span><span class='pill on'>Lớp cách nhiệt aerogel</span></div>",
+   "credit": "Ảnh minh họa: denvit / Pixabay, không phải cáp của Baseus"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Đọc kỹ <span class='hl'>trước khi mê</span></div><div class='pc'><div class='pro'><h4>Được</h4><p>✓ Gom ổ điện, củ sạc, cáp</p><p>✓ USB-C tới 67W</p><p>✓ Giá 349 tệ (~52 USD)</p></div><div class='con'><h4>Lưu ý</h4><p>✗ Nặng ~407 g, dày 24 mm</p><p>✗ Đế không dây chỉ 2,5W, làm cho đồng hồ Huawei</p><p>✗ Mới bán ở Trung Quốc qua JD.com</p></div></div><div class='body'>Bài gốc <b>không nêu</b> tổng công suất, độ dài cáp, màu sắc. Con số <b>2.500 W</b> cho ổ AC không rõ là mỗi ổ hay cả hai. Chưa có giá quốc tế.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Gọn bàn, <span class='hl'>nhưng chưa về VN.</span></div><div class='rule'></div><ol class='steps'><li>Baseus EnerCore CD11: 2 ổ AC, 2 USB-C, 1 USB-A, cáp rút, đế sạc 2,5W.</li><li>USB-C tối đa 67W khi cắm 1 cổng.</li><li>349 tệ ở Trung Quốc, chưa có tin bán quốc tế.</li></ol><div class='pills'><span class='pill on'>151 × 75 × 24 mm</span><span class='pill on'>~407 g</span></div><div class='hand'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>",
+   "credit": ""
+  }
+ ]
+}
