@@ -1,0 +1,34 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (07/12/2026), dẫn thông cáo PFU · Ảnh minh họa: DomPixabay, geralt / Pixabay, không phải HHKB Professional Elite",
+ "image_license": "Pixabay Content License (pixabay.com/service/license-summary); ảnh id 2308477 (DomPixabay), 70506 (geralt). Không dùng ảnh hãng: thông cáo PFU (pfu.ricoh.com/news/2026/news261022.html) không đọc được nên không xác minh được câu cho phép dùng ảnh; ảnh trong bài gốc ghi 'ⓘ PFU' trên Notebookcheck. Canva tạo được 1 ảnh (MAHdG67EqXk) nhưng generate-image thứ 2 lỗi và create-design báo quota cooldown nên không xuất được. Loại ảnh Pixabay 4759502 vì giống bàn phím gaming có thể nhận ra hãng.",
+ "slides": [
+  {
+   "label": "BẢN GIỚI HẠN",
+   "html": "<div class='kicker'>Kỷ niệm 30 năm HHKB</div><div class='title md'>Bàn phím ~2.052 USD, <span class='accent'>chỉ làm 300 chiếc?</span></div><div class='sub'>(HHKB Professional Elite, hãng PFU, Nhật Bản)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:570px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: DomPixabay / Pixabay, không phải HHKB Professional Elite"
+  },
+  {
+   "label": "VỎ NHÔM",
+   "html": "<div class='num'>01</div><div class='title md'>Vỏ cắt từ <span class='hl'>1 khối nhôm</span></div><div class='body'>Vỏ <b>phun cát rồi anod hóa</b> để lên màu. Switch điện dung <b>Type-S gõ êm</b>, khắc laser tên máy và số thứ tự ở đáy.</div><div class='pills'><span class='pill on'>Đen</span><span class='pill on'>Trắng</span><span class='pill on'>Snow</span></div><div class='card'><img src='img/keys.jpg' style='max-height:240px'></div>",
+   "credit": "Ảnh minh họa: geralt / Pixabay, không phải HHKB Professional Elite"
+  },
+  {
+   "label": "300 CHIẾC",
+   "html": "<div class='num'>02</div><div class='title md'>Chia cho <span class='hl'>2 thị trường</span></div><div class='bars'><div class='lab'>Nhật Bản</div><div class='bar'><div class='f' style='width:83%'>250 chiếc</div><div style='flex:1'></div></div><div class='lab'>Trung Quốc</div><div class='bar'><div class='f' style='width:17%'>50</div><div style='flex:1'></div></div></div><div class='body' style='margin-top:20px'><b>Hơn 900 người</b> bốc thăm từ tháng 10. Từ <b>7/12</b> mở bán <b>48 chiếc</b> qua PFU Direct, cộng số người trúng không lấy.</div><div class='pills'><span class='pill on'>Tới 30/6/2027</span><span class='pill on'>Giao sau 4–5 tháng</span></div>"
+  },
+  {
+   "label": "GIÁ & LỊCH SỬ",
+   "html": "<div class='num'>03</div><div class='title md'><span class='hl'>330.000 yên</span> đã gồm thuế</div><div class='body'>Khoảng <b>2.052 USD</b>, theo Notebookcheck. Sagamihara còn tặng <b>2 chiếc đen keycap trơn</b> làm quà cho người đóng góp <b>1,11 triệu yên</b>.</div><div class='pc'><div class='pro'><h4>2003</h4><p>“Elite” là tên mã khi phát triển HHKB Professional đời đầu</p></div><div class='pro'><h4>2006</h4><p>Bản nhôm HHKB Professional HG kỷ niệm 10 năm</p></div></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Đọc kỹ <span class='hl'>trước khi mê</span></div><div class='pc'><div class='pro'><h4>Được</h4><p>✓ Vỏ nhôm nguyên khối</p><p>✓ Switch Type-S gõ êm</p><p>✓ 4 góc gõ, kèm lục giác</p></div><div class='con'><h4>Lưu ý</h4><p>✗ Chỉ có bố cục tiếng Anh</p><p>✗ Chỉ cắm dây USB-C, không có hộc pin</p><p>✗ Chỉ bán ở Nhật, Trung Quốc</p></div></div><div class='body'>Bài gốc <b>không nêu</b> trọng lượng, kích thước, và không nhắc tới Bluetooth hay Việt Nam.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Món sưu tầm, <span class='hl'>không phải đồ đại trà.</span></div><div class='rule'></div><ol class='steps'><li>HHKB Professional Elite: vỏ nhôm nguyên khối, switch Type-S.</li><li>Chỉ 300 chiếc, 330.000 yên (~2.052 USD).</li><li>Đặt qua PFU Direct, chờ 4–5 tháng mới giao.</li></ol><div class='card'><img src='img/cover.jpg' style='max-height:170px'></div><div class='hand' style='margin-top:20px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>",
+   "credit": "Ảnh minh họa: DomPixabay / Pixabay, không phải HHKB Professional Elite"
+  }
+ ]
+}
