@@ -1,0 +1,32 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (07/12/2026), dẫn IT Home và JD.com · Ảnh minh họa: indraprojects / Pixabay, không phải Lecoo Watch SE",
+ "image_license": "Pixabay Content License; ảnh id 8300238 (indraprojects), đã cắt. Không có press kit: Lecoo Watch SE chỉ bán ở Trung Quốc qua JD.com, ảnh trong bài gốc ghi 'ⓘ IT Home', không tìm thấy newsroom Lenovo/Lecoo có ảnh sản phẩm này kèm câu cho phép dùng. Canva tạo được 1 ảnh (MAHdPHC9WN0) nhưng generate-image thứ 2 lỗi (2 lần) và create-design báo quota cooldown nên không xuất được.",
+ "slides": [
+  {
+   "label": "ĐỒNG HỒ MỚI",
+   "html": "<div class='kicker'>Lenovo vừa ra mắt ở Trung Quốc</div><div class='title md'>Màn AMOLED, pin tới 8 ngày, <span class='accent'>giá 299 tệ?</span></div><div class='sub'>(Lecoo Watch SE, khoảng 45 USD)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:560px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: indraprojects / Pixabay, không phải Lecoo Watch SE"
+  },
+  {
+   "label": "MÀN HÌNH & VỎ",
+   "html": "<div class='num'>01</div><div class='title md'>Mặt tròn <span class='hl'>1,43 inch AMOLED</span></div><div class='bars'><div class='lab'>Độ phân giải</div><div class='bar'><div class='f' style='width:100%'>466 × 466</div></div><div class='lab'>Vỏ</div><div class='bar'><div class='f' style='width:100%'>Hợp kim kẽm</div></div></div><div class='pills' style='margin-top:20px'><span class='pill on'>Kính Panda cong 2.5D</span><span class='pill on'>Núm xoay nhôm</span><span class='pill on'>Xám / Vàng champagne</span></div>"
+  },
+  {
+   "label": "PIN",
+   "html": "<div class='num'>02</div><div class='title md'>Pin <span class='hl'>350 mAh</span> dùng bao lâu?</div><div class='bars'><div class='lab'>Dùng bình thường</div><div class='bar'><div class='f' style='width:69%'>khoảng 5,5 ngày</div><div style='flex:1'></div></div><div class='lab'>Dùng nhẹ</div><div class='bar'><div class='f' style='width:100%'>tới 8 ngày</div></div><div class='lab'>Sạc đầy (sạc nam châm 2 chân)</div><div class='bar'><div class='f' style='width:40%'>~1,5 giờ</div><div style='flex:1'></div></div></div>"
+  },
+  {
+   "label": "TÍNH NĂNG",
+   "html": "<div class='num'>03</div><div class='title md'>Có gì <span class='hl'>trong 299 tệ?</span></div><div class='pills'><span class='pill on'>Nhịp tim</span><span class='pill on'>SpO2</span><span class='pill on'>Giấc ngủ</span><span class='pill on'>50 môn thể thao</span></div><div class='pills' style='margin-top:20px'><span class='pill on'>Nghe gọi Bluetooth 5.4</span><span class='pill on'>Alipay, WeChat Pay offline</span></div><div class='pills' style='margin-top:20px'><span class='pill on'>3ATM + IP68</span><span class='pill on'>SOS</span></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Còn nhiều điều <span class='hl'>chưa rõ</span></div><div class='pc'><div class='pro'><h4>Được</h4><p>✓ AMOLED 466 × 466</p><p>✓ Pin tới 8 ngày (dùng nhẹ)</p><p>✓ Nghe gọi, 3ATM + IP68</p></div><div class='con'><h4>Lưu ý</h4><p>✗ Bài gốc không nhắc GPS</p><p>✗ Không nêu độ sáng, cân nặng, app đi kèm</p><p>✗ Chỉ bán ở Trung Quốc qua JD.com từ 10/12</p><p>✗ Lenovo chưa nói giá, ngày bán ngoài Trung Quốc</p></div></div><div class='body' style='margin-top:20px'>Thông số do <b>Lenovo công bố</b>, Tom chưa dùng thử.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Rẻ, màn đẹp, <span class='hl'>còn chờ bản quốc tế.</span></div><div class='rule'></div><ol class='steps'><li>Lecoo Watch SE: AMOLED 1,43 inch, pin 350 mAh, tới 8 ngày.</li><li>Có nghe gọi, đo nhịp tim, SpO2, giấc ngủ, 50 môn thể thao.</li><li>299 tệ (khoảng 45 USD), bán ở Trung Quốc từ 10/12.</li></ol><div class='pills'><span class='pill on'>299 tệ</span><span class='pill on'>Tới 8 ngày</span><span class='pill on'>3ATM + IP68</span></div><div class='hand' style='margin-top:40px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>"
+  }
+ ]
+}
