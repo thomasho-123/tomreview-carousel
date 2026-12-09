@@ -1,0 +1,33 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (08/12/2026), dẫn trang sản phẩm Rode · Ảnh minh họa: OsloMetX / Pixabay, không phải Rode NTH-50 Wireless",
+ "image_license": "Pixabay Content License; ảnh id 4223911 (OsloMetX), đã cắt. Không dùng ảnh hãng: Terms of Use rode.com (rode.com/en-us/about/terms-of-use) không có câu cho phép dùng cho báo chí, mục 5.4 'you may not download, use, alter, copy, distribute... the Content', không thấy media kit. Canva tạo được 1 ảnh (MAHdM8QYSn0) nhưng generate-image thứ 2-3 lỗi và create-design báo quota cooldown nên không xuất được.",
+ "slides": [
+  {
+   "label": "TAI NGHE",
+   "html": "<div class='kicker'>Dây USB-C, dây 3.5 mm hay Bluetooth đều được</div><div class='title md'>Tai nghe phòng thu <span class='accent'>có núm vặn âm lượng?</span></div><div class='sub'>(Rode NTH-50 Wireless, giá 249 USD)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:530px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: OsloMetX / Pixabay, không phải Rode NTH-50 Wireless"
+  },
+  {
+   "label": "3 CÁCH KẾT NỐI",
+   "html": "<div class='num'>01</div><div class='title md'>Bản không dây của <span class='hl'>NTH-50 (2025)</span></div><div class='body'><b>NTH-50 Wireless</b> là tai nghe <b>on-ear</b> cho người làm âm thanh, có <b>3 kiểu kết nối</b>:</div><div class='pills'><span class='pill on'>USB-C</span><span class='pill on'>Jack 3.5 mm</span><span class='pill on'>Bluetooth 5.4</span></div><div class='body' style='margin-top:16px'>Hết pin vẫn nghe được bằng dây.</div><div class='pills' style='margin-top:20px'><span class='pill on'>aptX HD (24-bit/48 kHz)</span><span class='pill on'>aptX</span><span class='pill on'>AAC</span><span class='pill on'>SBC</span></div>"
+  },
+  {
+   "label": "THÔNG SỐ",
+   "html": "<div class='num'>02</div><div class='title md'>Thông số <span class='hl'>theo Rode</span></div><div class='bars'><div class='lab'>Driver</div><div class='bar'><div class='f' style='width:40%'>40 mm</div><div style='flex:1'></div></div><div class='lab'>Dải tần</div><div class='bar'><div class='f' style='width:100%'>5 Hz – 35 kHz</div></div><div class='lab'>Âm lượng tối đa (SPL)</div><div class='bar'><div class='f' style='width:85%'>124 dB</div><div style='flex:1'></div></div><div class='lab'>Giảm ồn bên ngoài (theo Rode)</div><div class='bar'><div class='f' style='width:55%'>tới 21 dB</div><div style='flex:1'></div></div></div>"
+  },
+  {
+   "label": "ĐIỂM LẠ",
+   "html": "<div class='num'>03</div><div class='title md'>Núm vặn thật, <span class='hl'>không phải nút bấm</span></div><div class='body'>Bài báo gọi <b>núm vặn âm lượng analog</b> là thứ <b>hiếm</b> trên tai nghe không dây hiện nay: chỉnh nhanh, chính xác, không phải bấm từng nấc.</div><div class='pills'><span class='pill on'>Mic Sonaura, beamforming, SNR 80 dB</span><span class='pill on'>Direct Monitoring 2 mức (nghe lại giọng mình)</span><span class='pill on'>Đệm tai, đệm đầu tự thay được</span><span class='pill on'>App Rode Central: 10 preset + EQ 4 dải</span></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Còn nhiều điều <span class='hl'>chưa biết</span></div><div class='pc'><div class='pro'><h4>Được</h4><p>✓ Cắm dây hay Bluetooth đều dùng</p><p>✓ Có aptX HD</p><p>✓ Núm vặn âm lượng</p></div><div class='con'><h4>Lưu ý</h4><p>✗ Bài gốc không nêu thời lượng pin, cân nặng, màu</p><p>✗ Chỉ ghi \"sớm\" có trên cửa hàng Rode ở Amazon, chưa có ngày</p><p>✗ Chưa có tin bán ở Việt Nam</p></div></div><div class='body' style='margin-top:20px'>Thông số trên là <b>Rode công bố</b>, Tom chưa dùng thử.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Hợp người làm âm thanh, <span class='hl'>còn chờ giá VN.</span></div><div class='rule'></div><ol class='steps'><li>Rode NTH-50 Wireless: USB-C, 3.5 mm, Bluetooth 5.4, aptX HD.</li><li>Driver 40 mm, có núm vặn âm lượng analog.</li><li>249 USD, chưa có ngày bán.</li></ol><div class='pills'><span class='pill on'>249 USD</span><span class='pill on'>Driver 40 mm</span></div><div class='hand' style='margin-top:40px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>",
+   "credit": ""
+  }
+ ]
+}
