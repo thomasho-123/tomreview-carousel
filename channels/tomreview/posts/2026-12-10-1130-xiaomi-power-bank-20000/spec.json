@@ -1,0 +1,33 @@
+{
+ "series": "TIN CÔNG NGHỆ",
+ "source": "Nguồn: Notebookcheck (09/12/2026), dẫn trang Xiaomi · Ảnh minh họa: tookapic, Alexandra_Koch / Pixabay, không phải ảnh Xiaomi Power Bank 20000",
+ "image_license": "Pixabay Content License; id 933487 (tookapic, đã cắt) cho cover và slide 4, id 7066127 (Alexandra_Koch, đã cắt) cho slide 3. Không có press kit: không tìm thấy newsroom Xiaomi có ảnh sản phẩm này kèm câu ghi rõ cho phép dùng; ảnh trong bài gốc ghi 'ⓘ Xiaomi' nên không dùng. Canva tạo được 1 ảnh (MAHdS98V9Z4) nhưng generate-image thứ 2 lỗi 2 lần và create-design báo quota cooldown nên không xuất được. Không dùng ảnh Pixabay 4396169 vì pin trong ảnh giống pin Xiaomi đời cũ, dễ gây hiểu nhầm.",
+ "slides": [
+  {
+   "label": "PIN DỰ PHÒNG",
+   "html": "<div class='kicker'>Xiaomi vừa mở bán ở châu Âu và Anh</div><div class='title md'>Pin 20.000 mAh, <span class='accent'>chưa tới 25 euro?</span></div><div class='sub'>(Xiaomi Power Bank 20000 22.5W)</div><div class='card' style='margin-top:50px'><img src='img/cover.jpg' style='height:520px;max-height:none'></div>",
+   "credit": "Ảnh minh họa: tookapic / Pixabay, không phải Xiaomi Power Bank 20000"
+  },
+  {
+   "label": "GIÁ BÁN",
+   "html": "<div class='num'>01</div><div class='title md'>Giá trên <span class='hl'>cửa hàng online Xiaomi</span></div><div class='bars'><div class='lab'>Anh</div><div class='bar'><div class='f' style='width:100%'>19,99 bảng</div></div><div class='lab'>Khu vực euro</div><div class='bar'><div class='f' style='width:100%'>24,99 euro</div></div><div class='lab'>Romania</div><div class='bar'><div class='f' style='width:100%'>119,99 lei</div></div></div><div class='body' style='margin-top:20px'>So sánh: pin nam châm UltraThin 10000 25W Xiaomi giá <b>69,99 bảng</b>.</div>"
+  },
+  {
+   "label": "CỔNG SẠC",
+   "html": "<div class='num'>02</div><div class='title md'>3 cổng, <span class='hl'>mỗi cổng tối đa 22,5W</span></div><div class='pills'><span class='pill on'>2 × USB-A</span><span class='pill on'>1 × USB-C</span><span class='pill on'>4 đèn LED báo pin</span></div><div class='card' style='margin-top:30px'><img src='img/cable.jpg' style='max-height:300px'></div><div class='body' style='margin-top:24px'>Bấm đúp nút kiểm tra pin để bật <b>chế độ dòng thấp</b> cho tai nghe Bluetooth.</div>",
+   "credit": "Ảnh minh họa: Alexandra_Koch / Pixabay"
+  },
+  {
+   "label": "SẠC NHANH CỠ NÀO",
+   "html": "<div class='num'>03</div><div class='title md'>Sạc nhanh, <span class='hl'>dưới mức 100 Wh</span></div><div class='bars'><div class='lab'>iPhone 17 sau 30 phút, từ 0% (Xiaomi công bố)</div><div class='bar'><div class='f' style='width:53%'>53%</div><div style='flex:1'></div></div><div class='lab'>Pin này</div><div class='bar'><div class='f' style='width:74%'>74 Wh</div><div style='flex:1'></div></div><div class='lab'>Giới hạn pin trên máy bay thương mại</div><div class='bar'><div class='f' style='width:100%'>100 Wh</div></div></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Đọc kỹ <span class='hl'>con số 20.000</span></div><div class='pc'><div class='pro'><h4>Được</h4><p>✓ Giá dưới 25 euro / 20 bảng</p><p>✓ 3 cổng, mỗi cổng 22,5W</p><p>✓ 74 Wh, dưới mức 100 Wh</p></div><div class='con'><h4>Lưu ý</h4><p>✗ Dung lượng định mức chỉ 12.000 mAh (ở 5V/3,6A)</p><p>✗ Tác giả cho rằng Anker Zolo 20000 sạc nhanh hơn chút</p><p>✗ Chưa rõ cân nặng, màu, bán ở VN</p></div></div><div class='body' style='margin-top:20px'>Số liệu sạc do <b>Xiaomi công bố</b>, Tom chưa dùng thử.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Rẻ, nhiều cổng, <span class='hl'>đọc kỹ dung lượng.</span></div><div class='rule'></div><ol class='steps'><li>Xiaomi Power Bank 20000 22.5W bán ở EU, Anh.</li><li>2 USB-A + 1 USB-C, mỗi cổng tối đa 22,5W, pin 74 Wh.</li><li>19,99 bảng / 24,99 euro; định mức 12.000 mAh ở 5V.</li></ol><div class='pills'><span class='pill on'>24,99 euro</span><span class='pill on'>3 cổng 22,5W</span><span class='pill on'>74 Wh</span></div><div class='hand' style='margin-top:10px'>Theo dõi để cập nhật tin công nghệ mỗi ngày!</div>"
+  }
+ ]
+}
