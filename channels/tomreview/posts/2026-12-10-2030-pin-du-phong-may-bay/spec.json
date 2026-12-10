@@ -1,0 +1,31 @@
+{
+ "series": "MẸO CÔNG NGHỆ",
+ "source": "Nguồn: Vietnam Airlines – trang Pin lithium và bài “Sạc dự phòng có được mang lên máy bay không” (đọc 10/12/2026) · Đồ họa: Tom Review",
+ "image_license": "Không dùng ảnh; toàn bộ là đồ họa tự vẽ trong engine.",
+ "slides": [
+  {
+   "label": "PIN DỰ PHÒNG",
+   "html": "<div class='kicker'>Sắp bay về quê ăn Tết?</div><div class='title'>Pin dự phòng <span class='accent'>có bị giữ lại?</span></div><div class='sub'>4 điều cần biết trước khi ra sân bay</div><div class='pc' style='margin-top:50px'><div class='pro'><h4>Hành lý xách tay</h4><p>✓ Được mang</p></div><div class='con'><h4>Vali ký gửi</h4><p>✗ Không được</p></div></div><div class='pills' style='margin-top:30px'><span class='pill on'>≤ 100 Wh</span><span class='pill on'>Tối đa 2 cục</span><span class='pill on'>Nhãn in rõ</span></div>"
+  },
+  {
+   "label": "XÁCH TAY",
+   "html": "<div class='num'>01</div><div class='title md'>Chỉ để trong <span class='hl'>hành lý xách tay</span></div><div class='pc'><div class='pro'><h4>Đúng</h4><p>✓ Balo, túi mang lên khoang</p><p>✓ Để chỗ dễ thấy, cạnh mình</p></div><div class='con'><h4>Sai</h4><p>✗ Bỏ trong vali ký gửi</p><p>✗ Kể cả khi đã tắt nguồn</p></div></div><div class='body' style='margin-top:24px'>Vietnam Airlines ghi rõ: <b>không được</b> để trong hành lý ký gửi.</div>"
+  },
+  {
+   "label": "MỐC DUNG LƯỢNG",
+   "html": "<div class='num'>02</div><div class='title md'>Hãng bay nhìn <span class='hl'>Wh</span>, không phải mAh</div><div class='bars'><div class='lab'>Đến 100 Wh</div><div class='bar'><div class='f' style='width:78%'>Được mang, tối đa 2 cục</div><div style='flex:1'></div></div><div class='lab'>Trên 100 đến 160 Wh</div><div class='bar'><div class='f' style='width:100%'>Phải được hãng chấp thuận trước</div></div><div class='lab'>Trên 160 Wh</div><div class='bar'><div class='f' style='width:100%;background:#c0392b'>Không được mang</div></div></div>"
+  },
+  {
+   "label": "TỰ TÍNH",
+   "html": "<div class='num'>03</div><div class='title md'>Đổi mAh ra <span class='hl'>Wh</span></div><div class='body' style='margin:10px 0 20px'>Wh = mAh ÷ 1000 × <b>3,7</b></div><div class='bars'><div class='lab' style='text-transform:none'>Pin 10.000 mAh</div><div class='bar'><div class='f' style='width:37%'>≈ 37 Wh</div><div style='flex:1'></div></div><div class='lab' style='text-transform:none'>Pin 20.000 mAh</div><div class='bar'><div class='f' style='width:74%'>≈ 74 Wh</div><div style='flex:1'></div></div><div class='lab' style='text-transform:none'>Pin 27.000 mAh</div><div class='bar'><div class='f' style='width:100%'>≈ 100 Wh, chạm ngưỡng</div></div></div><div class='body' style='margin-top:20px'>3,7V là điện áp cell pin, theo ví dụ của Vietnam Airlines.</div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Đủ Wh <span class='hl'>vẫn có thể bị giữ</span></div><ol class='steps'><li>Thân pin phải in rõ dung lượng. Mờ, không nhãn có thể bị từ chối.</li><li>Không dùng pin dự phòng trong suốt chuyến bay.</li><li>Mỗi hãng có thể khác, hỏi hãng trước khi bay.</li></ol><div class='pills' style='margin-top:30px'><span class='pill on'>Nhãn rõ</span><span class='pill x'>Sạc trên máy bay</span><span class='pill on'>Hỏi hãng</span></div><div class='body' style='margin-top:20px'>Pin 100–160 Wh cần báo hãng <b>trước</b>, đừng đợi ra quầy.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Xách tay, ≤ 100 Wh, <span class='hl'>nhãn rõ.</span></div><div class='rule'></div><ol class='steps'><li>Không bỏ pin vào vali ký gửi.</li><li>Pin 20.000 mAh thường khoảng 74 Wh, vẫn ổn.</li><li>Tối đa 2 cục, không dùng trên máy bay.</li></ol><div class='pills'><span class='pill on'>Xách tay</span><span class='pill on'>≤ 100 Wh</span><span class='pill on'>Tối đa 2 cục</span></div><div class='hand' style='margin-top:10px'>Theo dõi Tom để xem test thật!</div>"
+  }
+ ]
+}
