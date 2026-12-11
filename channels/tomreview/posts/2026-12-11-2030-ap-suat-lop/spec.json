@@ -1,0 +1,31 @@
+{
+ "series": "MẸO CÔNG NGHỆ",
+ "source": "Nguồn: Hankook Tire Việt Nam – Hướng dẫn chăm sóc lốp: Áp suất lốp; NHTSA – Tires (đọc 11/12/2026) · Đồ họa: Tom Review",
+ "image_license": "Không dùng ảnh; toàn bộ là đồ họa tự vẽ trong engine.",
+ "slides": [
+  {
+   "label": "BƠM LỐP",
+   "html": "<div class='kicker'>Sắp lái xe về quê ăn Tết?</div><div class='title'>Bơm lốp theo <span class='accent'>số in trên lốp?</span></div><div class='sub'>Nhiều người bơm sai chỗ này</div><div class='pc' style='margin-top:50px'><div class='pro'><h4>Tem ở cửa xe</h4><p>✓ Áp suất nên bơm</p></div><div class='con'><h4>Số trên thành lốp</h4><p>✗ Áp suất tối đa</p></div></div><div class='pills' style='margin-top:30px'><span class='pill on'>Lốp nguội</span><span class='pill on'>Mỗi tháng</span><span class='pill on'>Cả lốp dự phòng</span></div>"
+  },
+  {
+   "label": "SỐ ĐÚNG",
+   "html": "<div class='num'>01</div><div class='title md'>Số đúng nằm ở <span class='hl'>cửa xe</span></div><div class='pc'><div class='pro'><h4>Xem ở đây</h4><p>✓ Tem mặt trong cửa lái</p><p>✓ Sách hướng dẫn xe</p></div><div class='con'><h4>Đừng lấy</h4><p>✗ Số in trên thành lốp</p></div></div><div class='body' style='margin-top:24px'>Số trên thành lốp là áp suất <b>tối đa</b>, không phải mức nên bơm.</div>"
+  },
+  {
+   "label": "LÚC NÀO ĐO",
+   "html": "<div class='num'>02</div><div class='title md'>Đo khi lốp <span class='hl'>còn nguội</span></div><div class='body' style='margin:10px 0 20px'>Xe đỗ <b>ít nhất 3 giờ</b> mới đo.</div><ol class='steps'><li>Cắm đồng hồ vào van lốp.</li><li>So với số trên tem cửa xe.</li><li>Thiếu thì bơm, thừa thì xả bớt.</li></ol><div class='pills' style='margin-top:30px'><span class='pill on'>Lốp nguội</span><span class='pill on'>Đồng hồ đo</span><span class='pill x'>Vừa chạy xong</span></div>"
+  },
+  {
+   "label": "BAO LÂU ĐO",
+   "html": "<div class='num'>03</div><div class='title md'>Lốp tự xì <span class='hl'>~1 psi mỗi tháng</span></div><div class='bars'><div class='lab'>Mỗi tháng</div><div class='bar'><div class='f' style='width:100%'>Đo cả 4 lốp</div></div><div class='lab'>Trước chuyến đi xa</div><div class='bar'><div class='f' style='width:100%'>Đo lại lần nữa</div></div><div class='lab'>Lốp dự phòng</div><div class='bar'><div class='f' style='width:100%'>Đừng quên</div></div></div><div class='body' style='margin-top:20px'>Không đo thì lốp non dần mà mình không biết.</div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Non hay căng <span class='hl'>đều có hại</span></div><div class='pc' style='margin-top:30px'><div class='con'><h4>Non hơi</h4><p>✗ Mòn 2 mép lốp</p><p>✗ Dễ xịt, nổ lốp</p><p>✗ Tốn xăng hơn</p></div><div class='con'><h4>Căng quá</h4><p>✗ Mòn giữa lốp</p><p>✗ Lốp phồng như quả bóng</p></div></div><div class='body' style='margin-top:40px'>Đèn báo áp suất (TPMS) chỉ sáng khi lốp đã non nhiều.</div><div class='pills' style='margin-top:40px'><span class='pill on'>Tự đo mỗi tháng</span><span class='pill x'>Chờ đèn báo</span></div><div></div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Tem cửa xe, lốp nguội, <span class='hl'>đo mỗi tháng.</span></div><div class='rule'></div><ol class='steps'><li>Không bơm theo số trên thành lốp.</li><li>Đo sau khi đỗ xe 3 giờ.</li><li>Kiểm tra trước khi đi xa ngày Tết.</li></ol><div class='body'>Tom có video test bơm lốp thật trên kênh.</div><div class='hand' style='margin-top:10px'>Theo dõi Tom để xem test thật!</div>"
+  }
+ ]
+}
