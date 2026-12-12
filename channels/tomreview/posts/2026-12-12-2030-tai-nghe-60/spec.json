@@ -1,0 +1,31 @@
+{
+ "series": "MẸO CÔNG NGHỆ",
+ "source": "Nguồn: WHO – Deafness and hearing loss: Safe listening (Q&A); WHO – Tips for safe listening (đọc 12/12/2026) · Đồ họa: Tom Review",
+ "image_license": "Không dùng ảnh; toàn bộ là đồ họa tự vẽ trong engine.",
+ "slides": [
+  {
+   "label": "TAI NGHE",
+   "html": "<div class='kicker'>Đeo tai nghe cả ngày?</div><div class='title'>Mở tai nghe quá <span class='accent'>60%</span> là hại tai?</div><div class='sub'>WHO có câu trả lời</div><div class='pc' style='margin-top:90px'><div class='pro'><h4>WHO khuyên</h4><p>✓ Không quá 60% âm lượng</p></div><div class='con'><h4>Hay gặp</h4><p>✗ Vặn to át tiếng xe</p></div></div><div class='pills' style='margin-top:60px'><span class='pill on'>≤ 60%</span><span class='pill on'>Chống ồn</span><span class='pill on'>Nghỉ tai</span></div>"
+  },
+  {
+   "label": "QUY TẮC 60%",
+   "html": "<div class='num'>01</div><div class='title md'>Âm lượng <span class='hl'>không quá 60%</span></div><div class='pc'><div class='pro'><h4>Nên</h4><p>✓ Đặt ≤ 60% mức tối đa</p><p>✓ Tai nghe vừa tai, chống ồn</p></div><div class='con'><h4>Tránh</h4><p>✗ Vặn to để át tiếng ồn ngoài đường</p></div></div><div class='body' style='margin-top:24px'>Đây là lời khuyên của <b>WHO</b> cho thiết bị nghe cá nhân.</div>"
+  },
+  {
+   "label": "TO HƠN, NGHE ÍT HƠN",
+   "html": "<div class='num'>02</div><div class='title md'>To hơn thì <span class='hl'>nghe ít hơn</span> (giờ/tuần)</div><div class='bars'><div class='lab'>80 dB</div><div class='bar'><div class='f' style='width:100%'>40 giờ</div></div><div class='lab'>85 dB</div><div class='bar'><div class='f' style='width:62%'>12,5 giờ</div></div><div class='lab'>90 dB</div><div class='bar'><div class='f' style='width:40%'>4 giờ</div></div><div class='lab'>100 dB</div><div class='bar'><div class='f' style='width:22%'>20 phút</div></div></div>"
+  },
+  {
+   "label": "THÓI QUEN",
+   "html": "<div class='num'>03</div><div class='title md'>4 thói quen <span class='hl'>giữ tai</span></div><ol class='steps'><li>Đặt âm lượng ≤ 60%.</li><li>Chỗ ồn: dùng chống ồn, đừng vặn to.</li><li>Giới hạn giờ đeo mỗi ngày.</li><li>Dùng app đo mức nghe trên điện thoại.</li></ol><div class='pills' style='margin-top:50px'><span class='pill on'>≤ 60%</span><span class='pill on'>Chống ồn</span><span class='pill x'>Vặn to</span></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Hỏng tai vì ồn <span class='hl'>không hồi phục</span></div><div class='body' style='margin:16px 0 20px'>Có dấu hiệu này thì nên đi khám tai:</div><div class='pc'><div class='con'><h4>Dấu hiệu</h4><p>✗ Ù tai kéo dài</p><p>✗ Khó nghe chuông cửa, chuông báo</p><p>✗ Khó nghe người nói chỗ ồn</p></div></div><div class='pills' style='margin-top:30px'><span class='pill on'>Khám thính lực</span><span class='pill x'>Để lâu</span></div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>≤ 60%, chống ồn, <span class='hl'>cho tai nghỉ.</span></div><div class='rule'></div><ol class='steps'><li>Không vặn to để át tiếng xe.</li><li>Càng to, càng phải nghe ít.</li><li>Ù tai kéo dài thì đi khám.</li></ol><div class='body'>Tom có video test tai nghe chống ồn thật trên kênh.</div><div class='hand' style='margin-top:40px'>Theo dõi Tom để xem test thật!</div>"
+  }
+ ]
+}
