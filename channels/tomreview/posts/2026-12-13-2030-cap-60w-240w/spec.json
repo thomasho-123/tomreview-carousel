@@ -1,0 +1,31 @@
+{
+ "series": "MẸO CÔNG NGHỆ",
+ "source": "Nguồn: USB-IF – Cables and Connectors (usb.org/cable_connector) và thông cáo USB-IF 30/9/2021 về logo công suất cáp USB-C; Belkin – FAQ cáp BoostCharge Eco 240W CAB025 (đọc 13/12/2026) · Đồ họa: Tom Review",
+ "image_license": "Không dùng ảnh; toàn bộ là đồ họa tự vẽ trong engine.",
+ "slides": [
+  {
+   "label": "CÁP SẠC",
+   "html": "<div class='kicker'>Sắp mua cáp USB-C mới?</div><div class='title'>Cáp 60W hay 240W: <span class='accent'>khác gì?</span></div><div class='sub'>Mua sai là sạc chậm mà không biết</div><div class='pc' style='margin-top:110px'><div class='pro'><h4>Cáp 60W</h4><p>20V × 3A</p></div><div class='con'><h4>Cáp 240W</h4><p>48V × 5A</p></div></div><div class='pills' style='margin-top:80px'><span class='pill on'>Logo USB-IF</span><span class='pill on'>Củ sạc</span><span class='pill on'>Máy nhận</span></div>"
+  },
+  {
+   "label": "NHÌN LOGO",
+   "html": "<div class='num'>01</div><div class='title md'>Nhìn <span class='hl'>logo trên cáp</span></div><div class='pills' style='margin:20px 0 30px'><span class='pill on'>60W</span><span class='pill on'>240W</span></div><div class='body'>USB-IF yêu cầu mọi cáp <b>USB-C sang USB-C</b> được chứng nhận phải in logo <b>60W</b> hoặc <b>240W</b>.</div><div class='pc' style='margin-top:30px'><div class='pro'><h4>Có logo</h4><p>✓ Đã qua phòng test</p><p>✓ Biết rõ 60W hay 240W</p></div><div class='con'><h4>Không logo</h4><p>✗ Chỉ là lời hãng tự ghi</p></div></div>"
+  },
+  {
+   "label": "CON SỐ",
+   "html": "<div class='num'>02</div><div class='title md'>Chênh nhau <span class='hl'>4 lần</span> công suất</div><div class='bars'><div class='lab'>Cáp 60W (20V × 3A)</div><div class='bar'><div class='f' style='width:25%'>60W</div></div><div class='lab'>Cáp 240W (48V × 5A)</div><div class='bar'><div class='f' style='width:100%'>240W</div></div></div><div class='body' style='margin-top:24px'>Mức 240W có từ chuẩn <b>USB PD 3.1</b>.</div>"
+  },
+  {
+   "label": "MẮT XÍCH YẾU",
+   "html": "<div class='num'>03</div><div class='title md'>Sạc nhanh theo <span class='hl'>mắt xích yếu nhất</span></div><ol class='steps' style='margin-top:30px'><li>Củ sạc: củ 100W thì tối đa 100W.</li><li>Cáp: cáp 60W thì tối đa 60W.</li><li>Máy: máy nhận bao nhiêu, sạc bấy nhiêu.</li></ol><div class='body' style='margin-top:24px'>Ví dụ: laptop 100W + củ 100W + <b>cáp 60W</b> → chỉ còn <b>60W</b>.</div><div class='pills' style='margin-top:30px'><span class='pill on'>Củ</span><span class='pill on'>Cáp</span><span class='pill on'>Máy</span></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Cáp 240W <span class='hl'>không phải phép màu</span></div><div class='pc' style='margin-top:30px'><div class='pro'><h4>Có ích khi</h4><p>✓ Laptop, củ 100W trở lên</p></div><div class='con'><h4>Không giúp</h4><p>✗ Máy nhận ít vẫn sạc như cũ</p><p>✗ Không nói tốc độ dữ liệu</p></div></div><div class='body' style='margin-top:24px'>Ví dụ: cáp 240W CAB025 của Belkin chỉ truyền dữ liệu <b>USB 2.0 (480 Mbps)</b>.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Xem số W <span class='hl'>trên cáp</span> trước khi mua.</div><div class='rule'></div><ol class='steps'><li>Máy và củ dưới 60W: cáp 60W là đủ.</li><li>Laptop, củ 100W trở lên: chọn 240W.</li><li>Ưu tiên cáp có logo USB-IF.</li></ol><div class='body'>Tom có video test cáp 240W thật trên kênh.</div><div class='hand' style='margin-top:40px'>Theo dõi Tom để xem test thật!</div>"
+  }
+ ]
+}
