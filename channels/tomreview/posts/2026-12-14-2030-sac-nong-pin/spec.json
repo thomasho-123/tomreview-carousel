@@ -1,0 +1,31 @@
+{
+ "series": "MẸO CÔNG NGHỆ",
+ "source": "Nguồn: Apple – Maximizing Battery Life and Lifespan (apple.com/batteries/maximizing-performance); Apple Support 108055 – Charge Limit và Optimized Battery Charging (đọc 14/12/2026) · Đồ họa: Tom Review",
+ "image_license": "Không dùng ảnh; toàn bộ là đồ họa tự vẽ trong engine.",
+ "slides": [
+  {
+   "label": "PIN ĐIỆN THOẠI",
+   "html": "<div class='kicker'>Hay sạc lúc máy đang nóng?</div><div class='title'>Vừa sạc vừa nóng, <span class='accent'>pin có chai?</span></div><div class='sub'>Trời nóng càng phải để ý</div><div class='bars' style='margin-top:110px'><div class='lab'>Apple khuyên: 16–22°C</div><div class='bar'><div class='f' style='width:49%'>22°C</div></div><div class='lab'>Trên 35°C: hại pin vĩnh viễn</div><div class='bar'><div class='f' style='width:100%'>35°C+</div></div></div>"
+  },
+  {
+   "label": "NHIỆT ĐỘ",
+   "html": "<div class='num'>01</div><div class='title md'>Nóng mới là <span class='hl'>kẻ thù của pin</span></div><div class='body'>Apple: để máy ở nơi <b>trên 35°C</b> có thể làm <b>giảm dung lượng pin vĩnh viễn</b>. Sạc trong môi trường nóng còn hại thêm.</div><div class='pc' style='margin-top:30px'><div class='pro'><h4>Nên</h4><p>✓ Sạc chỗ thoáng, mát</p></div><div class='con'><h4>Tránh</h4><p>✗ Sạc dưới nắng, trong xe</p></div></div>"
+  },
+  {
+   "label": "ỐP LƯNG",
+   "html": "<div class='num'>02</div><div class='title md'>Sạc thấy nóng? <span class='hl'>Tháo ốp ra</span></div><div class='body'>Theo Apple, sạc khi máy nằm trong <b>một số loại ốp</b> có thể sinh nhiệt thừa, ảnh hưởng dung lượng pin.</div><ol class='steps' style='margin-top:30px'><li>Cắm sạc, sờ lưng máy.</li><li>Nóng rõ → tháo ốp.</li></ol><div class='pc' style='margin-top:30px'><div class='pro'><h4>Nên</h4><p>✓ Sạc khi máy đã nguội</p></div><div class='con'><h4>Tránh</h4><p>✗ Để ốp khi máy sạc nóng ran</p></div></div>"
+  },
+  {
+   "label": "100% QUÁ LÂU",
+   "html": "<div class='num'>03</div><div class='title md'>Bật <span class='hl'>sạc tối ưu</span></div><div class='body'>iPhone học thói quen sạc, <b>tạm dừng ở 80%</b> khi đoán bạn cắm lâu, rồi sạc đầy trước lúc rút.</div><div class='pills' style='margin-top:30px'><span class='pill on'>iPhone 15 trở lên: giới hạn 80–100%</span></div><div class='body' style='margin-top:20px'>Cài đặt → Pin → Sạc</div><div class='bars' style='margin-top:30px'><div class='lab'>Cắm lâu: tạm giữ</div><div class='bar'><div class='f' style='width:80%'>80%</div></div><div class='lab'>Trước lúc rút</div><div class='bar'><div class='f' style='width:100%'>100%</div></div></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>Máy dừng ở 80% <span class='hl'>chưa chắc là lỗi</span></div><div class='body'>Apple ghi: khi pin quá nóng, phần mềm có thể <b>giới hạn sạc trên 80%</b>. Để máy nguội, sạc tiếp.</div><div class='pc' style='margin-top:30px'><div class='pro'><h4>Cất máy lâu</h4><p>✓ Sạc khoảng 50%</p></div><div class='con'><h4>Lưu ý</h4><p>✗ Đây là hướng dẫn cho iPhone</p></div></div><div class='pills' style='margin-top:40px'><span class='pill on'>Nóng → chờ nguội</span><span class='pill on'>Cất lâu → 50%</span></div><div class='body' style='margin-top:24px'>Máy Android: xem trang hỗ trợ của hãng.</div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Giữ máy <span class='hl'>mát</span> khi sạc.</div><div class='rule'></div><ol class='steps'><li>Không sạc dưới nắng, trong xe nóng.</li><li>Máy nóng thì tháo ốp.</li><li>Bật sạc tối ưu.</li></ol><div class='body'>Tom có video test củ sạc thật trên kênh.</div><div class='hand' style='margin-top:90px'>Theo dõi Tom để xem test thật!</div>"
+  }
+ ]
+}
