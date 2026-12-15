@@ -1,0 +1,31 @@
+{
+ "series": "MẸO CÔNG NGHỆ",
+ "source": "Nguồn: soundcore – ANC vs ENC (soundcore.com/blogs/open-ear/anc-vs-enc) và ANC vs mic noise cancellation; Xiaomi FAQ KA-512817 – Redmi Buds 6 (đọc 15/12/2026) · Đồ họa: Tom Review",
+ "image_license": "Không dùng ảnh; toàn bộ là đồ họa tự vẽ trong engine.",
+ "slides": [
+  {
+   "label": "TAI NGHE",
+   "html": "<div class='kicker'>Mua tai nghe hay thấy chữ ENC?</div><div class='title'>Tai nghe ghi ENC <span class='accent'>có chống ồn cho bạn?</span></div><div class='sub'>Chưa chắc. Hai chữ, hai việc khác nhau</div><div class='pc' style='margin-top:110px'><div class='pro'><h4>ANC</h4><p>Bớt ồn cho tai bạn</p></div><div class='con'><h4>ENC</h4><p>Người nghe máy nghe rõ bạn</p></div></div>"
+  },
+  {
+   "label": "ANC",
+   "html": "<div class='num'>01</div><div class='title md'>ANC: <span class='hl'>bớt ồn cho tai bạn</span></div><div class='body'>Tai nghe phát ra sóng âm <b>ngược</b> với tiếng ồn để hai bên triệt tiêu nhau. Hợp nhất với tiếng <b>đều, trầm</b>.</div><div class='pc' style='margin-top:30px'><div class='pro'><h4>Giảm tốt</h4><p>✓ Máy lạnh, động cơ xe buýt, máy bay</p></div><div class='con'><h4>Khó hơn</h4><p>✗ Tiếng nói chuyện, tiếng động đột ngột</p></div></div>"
+  },
+  {
+   "label": "ENC",
+   "html": "<div class='num'>02</div><div class='title md'>ENC: <span class='hl'>lọc ồn khi gọi điện</span></div><div class='body'>Mic hướng về phía miệng, lọc tiếng ồn xung quanh để <b>người bên kia</b> nghe rõ giọng bạn.</div><ol class='steps' style='margin-top:30px'><li>Bạn gọi giữa đường đông.</li><li>ENC lọc bớt tiếng xe.</li><li>Tai bạn vẫn nghe ồn như cũ.</li></ol>"
+  },
+  {
+   "label": "AI ĐƯỢC LỢI",
+   "html": "<div class='num'>03</div><div class='title md'>Cùng giảm ồn, <span class='hl'>nhưng cho 2 người khác nhau</span></div><div class='body'>Xiaomi ghi rõ: ENC và ANC đều giảm ồn, nhưng <b>bên được lợi khác nhau</b>. Redmi Buds 6 có cả hai.</div><div class='bars' style='margin-top:40px'><div class='lab'>ANC → tai của bạn</div><div class='bar'><div class='f' style='width:100%'>Bạn</div></div><div class='lab'>ENC → người nghe máy</div><div class='bar'><div class='f' style='width:100%'>Người kia</div></div></div>"
+  },
+  {
+   "label": "NHƯNG KHOAN",
+   "html": "<div class='title md'>ANC <span class='hl'>không phải lúc nào cũng nên bật</span></div><div class='body'>Theo soundcore: ANC có thể <b>tốn pin hơn</b>, vài người thấy <b>tai hơi ù</b>, và bạn nghe xung quanh kém đi.</div><div class='pc' style='margin-top:30px'><div class='pro'><h4>Nên bật</h4><p>✓ Xe buýt, máy bay, phòng máy lạnh</p></div><div class='con'><h4>Nên tắt</h4><p>✗ Đi xe máy, chạy bộ ngoài đường</p></div></div><div class='pills' style='margin-top:40px'><span class='pill on'>Hết pin nhanh → thử tắt ANC</span></div>"
+  },
+  {
+   "label": "TÓM LẠI",
+   "html": "<div class='title md'>Mua theo <span class='hl'>cách bạn dùng</span>.</div><div class='rule'></div><ol class='steps'><li>Muốn yên tĩnh trên xe, máy bay → tìm ANC.</li><li>Gọi điện nhiều → xem ENC, mic.</li><li>Cần cả hai → hộp phải ghi đủ.</li></ol><div class='body'>Tom có video test tai nghe chống ồn thật trên kênh.</div><div class='hand' style='margin-top:80px'>Theo dõi Tom để xem test thật!</div>"
+  }
+ ]
+}
